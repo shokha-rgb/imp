@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.M.-Partner</title>
+<meta name="description" content="ТОО «I.M.-Partner»: завод полимерных труб в Таразе. Трубы ПЭ, ПП-R и ПВХ диаметром 20–630 мм, строительство ВОЛС под ключ.">
+<meta name="theme-color" content="#1F2C3E">
+<meta property="og:title" content="I.M.-Partner">
+<meta property="og:description" content="ТОО «I.M.-Partner»: завод полимерных труб в Таразе. Трубы ПЭ, ПП-R и ПВХ диаметром 20–630 мм, строительство ВОЛС под ключ.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;family=Unbounded:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#090A0C;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:#FFFFFF}
+a:hover{color:#FFFFFF}
+section[id]{scroll-margin-top:76px}
+.navd{transition:color 0.2s}
+.navd:hover{color:#FFFFFF !important}
+.btn{transition:transform 0.15s ease,filter 0.2s}
+.btn:hover{filter:brightness(1.12)}
+.ghost{transition:background 0.2s,transform 0.15s ease}
+.ghost:hover{background:rgba(255,255,255,0.08) !important}
+.btn:active,.ghost:active,.icon-btn:active{transform:scale(0.96)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #6FA8FF;outline-offset:3px}
+input,textarea,button{font-family:inherit}
+input,textarea{transition:border-color 0.2s,background 0.2s}
+input:focus,textarea:focus{border-color:rgba(255,255,255,0.6) !important;background:rgba(0,0,0,0.4) !important}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,0.42)}
+
+.hdr-desk{display:flex}
+.hdr-mob{display:none}
+@media (max-width: 1339px){.hdr-phone{display:none !important}}
+@media (max-width: 1200px){.hdr-desk{display:none}.hdr-mob{display:flex}}
+
+@keyframes ringIn{from{opacity:0;transform:translate(-50%,-50%) scale(0.86)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.ring{animation:ringIn 0.9s cubic-bezier(0.2,0.7,0.2,1) both}
+@keyframes sheen{from{background-position:100% 0,0 0}to{background-position:0% 0,0 0}}
+.sheen{animation:sheen 2.4s 0.6s cubic-bezier(0.4,0,0.2,1) both}
+
+@keyframes menuIn{from{opacity:0}to{opacity:1}}
+@keyframes itemIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.menu{animation:menuIn 0.25s ease both}
+.menu .mi{animation:itemIn 0.5s cubic-bezier(0.2,0.7,0.2,1) both}
+
+@keyframes extrude{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes layY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
+.ex{transform-origin:left center}
+.pre .ex{transform:scaleX(0)}
+.go .ex{animation:extrude 1s cubic-bezier(0.2,0.7,0.2,1) both}
+
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 4px}
+.steps li{position:relative;display:flex;flex-direction:column;gap:12px;padding:38px 24px 0 0}
+.steps .bar{position:absolute;left:0;right:0;top:0;height:10px;border-radius:2px;transform-origin:left center;background:linear-gradient(180deg,#FFB673 0%,#E8731F 50%,#A9490B 100%);box-shadow:0 0 24px rgba(232,115,31,0.35)}
+.steps.pre .bar{transform:scaleX(0)}
+.steps.go .bar{animation:extrude 0.6s cubic-bezier(0.4,0,0.2,1) both}
+@media (max-width: 900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@keyframes drawIn{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.kz-draw{stroke-dasharray:1 1}
+.pre .kz-draw{stroke-dashoffset:1}
+.go .kz-ship-m{animation:drawIn 1.3s 0.35s cubic-bezier(0.4,0,0.2,1) both}
+.go .kz-route{animation:drawIn 0.9s 1.55s cubic-bezier(0.4,0,0.2,1) both}
+.pre .kz-land{opacity:0}
+.go .kz-land{animation:fadeIn 0.8s ease both}
+.kz-pin{position:absolute;border-radius:50%;box-sizing:border-box}
+.pre .kz-pin{transform:scale(0)}
+.go .kz-pin{animation:pop 0.45s both}
+.go .kz-pin.p1{animation-delay:0.2s}
+.go .kz-pin.p2{animation-delay:1.45s}
+.go .kz-pin.p3{animation-delay:2.4s}
+.kz-lbl{position:absolute;margin:0;font-size:15px;font-weight:600;line-height:1.25;color:#FFFFFF;white-space:nowrap}
+.kz-lbl span{display:block;font-size:13px}
+.pre .kz-lbl{opacity:0}
+.go .kz-lbl{animation:fadeIn 0.5s both}
+.go .kz-lbl.l1{animation-delay:0.3s}
+.go .kz-lbl.l2{animation-delay:1.5s}
+.go .kz-lbl.l3{animation-delay:2.45s}
+@media (max-width: 600px){.kz-lbl{font-size:13px}.kz-lbl span{font-size:12px}.readout{text-align:left !important}}
+
+.root{position:relative}
+.zpt{position:absolute;z-index:3;pointer-events:none;left:max(14px, calc(50% - 650px));top:var(--zt,0px);height:var(--zh,0px);width:4px;margin-left:-2px;opacity:0;transition:opacity 0.6s ease}
+.zpt[data-ready]{opacity:1}
+.zpt::before{content:"";position:absolute;left:1px;top:0;bottom:0;width:2px;background:repeating-linear-gradient(180deg,rgba(255,255,255,0.18) 0px,rgba(255,255,255,0.18) 6px,rgba(255,255,255,0) 6px,rgba(255,255,255,0) 14px)}
+.zpt-fill{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:2px;transform-origin:center top;transform:scaleY(var(--zp,0));will-change:transform;background:linear-gradient(90deg,#A9490B 0%,#FFB673 45%,#E8731F 72%,#A9490B 100%);box-shadow:0 0 14px rgba(232,115,31,0.5)}
+.zpt-head{position:absolute;left:50%;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#FFD2A6;box-shadow:0 0 10px 3px rgba(255,160,80,0.75);transform:translateY(calc(var(--zp,0) * var(--zh,0px)));will-change:transform}
+.zn{position:absolute;left:50%;top:var(--y,0px);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;box-sizing:border-box;border:2px solid rgba(255,255,255,0.32);background:rgba(10,14,20,0.6);transition:background 0.3s,border-color 0.3s,box-shadow 0.3s,transform 0.3s}
+.zn[data-on]{border-color:#FFB673;background:#E8731F;box-shadow:0 0 12px rgba(232,115,31,0.75);transform:scale(1.15)}
+@keyframes zFill{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes zHead{from{transform:translateY(0px)}to{transform:translateY(var(--zh,0px))}}
+@keyframes zOn{from{border-color:rgba(255,255,255,0.32);background:rgba(10,14,20,0.6);box-shadow:0 0 0 rgba(232,115,31,0);transform:scale(1)}to{border-color:#FFB673;background:#E8731F;box-shadow:0 0 12px rgba(232,115,31,0.75);transform:scale(1.15)}}
+@supports (animation-timeline: view()){
+.zpt{view-timeline-name:--zline}
+.zpt-fill{animation:zFill linear both;animation-timeline:--zline;animation-range:cover 38vh cover calc(100% - 62vh)}
+.zpt-head{animation:zHead linear both;animation-timeline:--zline;animation-range:cover 38vh cover calc(100% - 62vh)}
+.zn{transition:none;animation:zOn linear both;animation-timeline:view();animation-range:cover 38vh cover calc(38vh + 14px)}
+}
+@media (max-width: 760px){.zpt{left:8px;width:3px;margin-left:-1.5px}.zpt::before{left:0.5px}.zn{width:10px;height:10px;margin:-5px 0 0 -5px}.zpt-head{width:8px;height:8px;margin:-4px 0 0 -4px}}
+
+.paper{transform:rotate(-2.5deg);transition:transform 0.35s cubic-bezier(0.2,0.7,0.2,1)}
+.paper.p2{transform:rotate(2deg)}
+.paper:hover,.paper:focus-visible{transform:rotate(0deg) scale(1.03)}
+.cert dd{overflow-wrap:anywhere}
+@media (max-width: 600px){.cert{flex-direction:column;align-items:stretch !important}.paper{width:58% !important;align-self:center}}
+@media (prefers-reduced-motion: reduce){.paper{transition:none}}
+.mbar{display:none}
+@keyframes barIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+@media (max-width: 760px){
+.mbar{display:flex;animation:barIn 0.35s cubic-bezier(0.2,0.7,0.2,1) both}
+.root{padding-bottom:88px}
+}
+@media (max-width: 600px){
+.cta-row > a{flex:1 1 100%;text-align:center}
+.pipe-g{flex-basis:100% !important}
+.form-btn{align-self:stretch !important}
+.steps{grid-template-columns:1fr;gap:0}
+.steps li{padding:0 0 36px 36px}
+.steps .bar{left:0;right:auto;top:6px;bottom:0;width:8px;height:auto;transform-origin:center top;background:linear-gradient(90deg,#FFB673 0%,#E8731F 50%,#A9490B 100%)}
+.steps.pre .bar{transform:scaleY(0)}
+.steps.go .bar{animation-name:layY}
+}
+.addbtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid rgba(255,255,255,0.3);border-radius:2px;background:transparent;color:#FFFFFF;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;transition:background 0.2s,border-color 0.2s,transform 0.15s ease}
+.addbtn:hover{background:rgba(255,255,255,0.08)}
+.addbtn:active{transform:scale(0.96)}
+.addbtn.on{border-color:rgba(255,255,255,0.6);background:rgba(255,255,255,0.12);animation:pop 0.35s both}
+.seg{font-family:inherit;transition:background 0.2s,border-color 0.2s,transform 0.15s ease}
+.seg:hover{background:rgba(255,255,255,0.08)}
+.seg:active{transform:scale(0.97)}
+.seg:disabled{opacity:0.38;cursor:not-allowed}
+.btn:disabled{opacity:0.45;cursor:not-allowed}
+select{font-family:inherit}
+.cart-row{animation:itemIn 0.35s cubic-bezier(0.2,0.7,0.2,1) both}
+.badge{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;margin-left:8px;border-radius:999px;background:#FFFFFF;color:#1B1E22;font-size:12px;font-weight:700;animation:pop 0.35s both}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,16px)}to{opacity:1;transform:translate(-50%,0)}}
+.toast{position:fixed;left:50%;bottom:24px;z-index:45;transform:translateX(-50%);animation:toastIn 0.3s cubic-bezier(0.2,0.7,0.2,1) both}
+@media (max-width: 760px){.toast{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media (prefers-reduced-motion: reduce){.cart-row,.badge,.toast,.addbtn.on{animation:none}}
+@media (prefers-reduced-motion: reduce){
+html{scroll-behavior:auto}
+.ring,.sheen,.menu,.menu .mi,.mbar{animation:none}
+.pre .ex,.steps.pre .bar,.pre .kz-pin{transform:none}
+.go .ex,.steps.go .bar,.go .kz-pin,.go .kz-draw,.go .kz-land,.go .kz-lbl{animation:none}
+.pre .kz-draw{stroke-dashoffset:0}
+.pre .kz-land,.pre .kz-lbl{opacity:1}
+.zn,.zpt{transition:none}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="application/json" id="dc-tpl">["\n",["div",[["id","top"],["class","root"],["ref","{{refs.root}}"],["style","font-family: 'Onest', 'Segoe UI', Arial, sans-serif; color: #F2F4F6; background: {{t.deep}}; min-width: 0"]],["\n",["div",[["class","zpt"],["ref","{{refs.zpt}}"],["aria-hidden","true"]],[["div",[["class","zpt-fill"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["i",[["class","zn"]],[]],["div",[["class","zpt-head"]],[]]]],"\n\n",["header",[["style","position: sticky; top: 0; z-index: 30; background: {{t.glass}}; backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); border-bottom: 1px solid rgba(255,255,255,0.08)"]],["\n",["div",[["style","max-width: 1360px; margin: 0 auto; padding: 12px clamp(16px, 4vw, 48px); display: flex; align-items: center; justify-content: space-between; gap: 16px 32px"]],["\n",["a",[["href","#top"],["style","display: flex; align-items: center; gap: 12px; flex-shrink: 0; text-decoration: none"]],["\n",["img",[["src","assets/logo.svg"],["alt",""],["width","44"],["height","44"],["style","width: 44px; height: 44px; display: block"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 17px; white-space: nowrap; color: #FFFFFF"]],["I.M.-Partner"]],"\n"]],"\n",["nav",[["class","hdr-desk"],["aria-label","Разделы сайта"],["style","flex-wrap: nowrap; white-space: nowrap; gap: 26px"]],["\n",["a",[["class","navd"],["href","#products"],["style","color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px; padding: 10px 0"]],["Продукция"]],"\n",["a",[["class","navd"],["href","#calc"],["style","color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px; padding: 10px 0"]],["Калькулятор"]],"\n",["a",[["class","navd"],["href","#fiber"],["style","color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px; padding: 10px 0"]],["ВОЛС под ключ"]],"\n",["a",[["class","navd"],["href","#projects"],["style","color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px; padding: 10px 0"]],["Проект"]],"\n",["a",[["class","navd"],["href","#about"],["style","color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px; padding: 10px 0"]],["О компании"]],"\n"]],"\n",["div",[["class","hdr-desk"],["style","flex-wrap: nowrap; flex-shrink: 0; white-space: nowrap; align-items: center; gap: 20px"]],["\n",["nav",[["aria-label","Язык сайта"],["style","display: flex; gap: 2px; padding: 2px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px"]],["\n",["a",[["class","navd"],["href","kz.html"],["lang","kk"],["hreflang","kk"],["style","display: flex; align-items: center; min-height: 36px; padding: 0 10px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.66); text-decoration: none"]],["KZ"]],"\n",["span",[["aria-current","page"],["style","display: flex; align-items: center; min-height: 36px; padding: 0 10px; font-size: 13px; font-weight: 600; color: #FFFFFF; background: rgba(255,255,255,0.14)"]],["RU"]],"\n",["a",[["class","navd"],["href","en.html"],["lang","en"],["hreflang","en"],["style","display: flex; align-items: center; min-height: 36px; padding: 0 10px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.66); text-decoration: none"]],["EN"]],"\n"]],"\n",["a",[["class","navd hdr-phone"],["href","tel:+77781244486"],["onclick","{{onTel}}"],["style","color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 0"]],["+7 778 124 44 86"]],"\n",["a",[["class","btn"],["href","#contacts"],["style","display: inline-flex; align-items: center; background: {{accent}}; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 13px 20px; border-radius: 2px"]],["Запросить КП",["sc-if",[["value","{{hasCart}}"],["hint-placeholder-val","{{ false }}"]],[["span",[["class","badge"]],["{{cartCount}}"]]]]]],"\n"]],"\n",["button",[["class","hdr-mob icon-btn"],["type","button"],["aria-label","Открыть меню"],["aria-expanded","{{menuOpenStr}}"],["onclick","{{openMenu}}"],["style","align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255,255,255,0.22); border-radius: 4px; background: rgba(255,255,255,0.06); color: #FFFFFF; cursor: pointer; transition: transform 0.15s ease"]],["\n",["svg",[["width","22"],["height","22"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["aria-hidden","true"]],[["path",[["d","M4 7h16M4 12h16M4 17h10"]],[]]]],"\n"]],"\n"]],"\n"]],"\n\n",["sc-if",[["value","{{menuOpen}}"],["hint-placeholder-val","{{ false }}"]],["\n",["div",[["class","menu"],["role","dialog"],["aria-modal","true"],["aria-label","Меню"],["style","position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; padding: 12px 20px 28px; overflow-y: auto; background: radial-gradient(640px 520px at 85% 0%, {{t.glow}} 0%, {{t.deep}} 72%)"]],["\n",["div",[["style","display: flex; align-items: center; justify-content: space-between; gap: 16px"]],["\n",["div",[["style","display: flex; align-items: center; gap: 12px"]],["\n",["img",[["src","assets/logo.svg"],["alt",""],["width","44"],["height","44"],["style","width: 44px; height: 44px; display: block"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 17px; color: #FFFFFF"]],["I.M.-Partner"]],"\n"]],"\n",["button",[["class","icon-btn"],["type","button"],["aria-label","Закрыть меню"],["onclick","{{closeMenu}}"],["style","display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255,255,255,0.22); border-radius: 4px; background: rgba(255,255,255,0.06); color: #FFFFFF; cursor: pointer; transition: transform 0.15s ease"]],["\n",["svg",[["width","22"],["height","22"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["aria-hidden","true"]],[["path",[["d","M6 6l12 12M18 6L6 18"]],[]]]],"\n"]],"\n"]],"\n",["nav",[["aria-label","Разделы сайта"],["style","display: flex; flex-direction: column; margin-top: 32px"]],["\n",["a",[["class","mi"],["href","#products"],["onclick","{{closeMenu}}"],["style","animation-delay: 60ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["Продукция"]],"\n",["a",[["class","mi"],["href","#calc"],["onclick","{{closeMenu}}"],["style","animation-delay: 85ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["Калькулятор"]],"\n",["a",[["class","mi"],["href","#fiber"],["onclick","{{closeMenu}}"],["style","animation-delay: 110ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["ВОЛС под ключ"]],"\n",["a",[["class","mi"],["href","#projects"],["onclick","{{closeMenu}}"],["style","animation-delay: 160ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["Проект"]],"\n",["a",[["class","mi"],["href","#about"],["onclick","{{closeMenu}}"],["style","animation-delay: 210ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["О компании"]],"\n",["a",[["class","mi"],["href","#certs"],["onclick","{{closeMenu}}"],["style","animation-delay: 235ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["Сертификаты"]],"\n",["a",[["class","mi"],["href","#contacts"],["onclick","{{closeMenu}}"],["style","animation-delay: 260ms; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.10); color: #FFFFFF; text-decoration: none; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 24px"]],["Контакты"]],"\n"]],"\n",["div",[["class","mi"],["style","animation-delay: 320ms; margin-top: auto; padding-top: 36px; display: flex; flex-direction: column; gap: 14px"]],["\n",["nav",[["aria-label","Язык сайта"],["style","display: flex; align-self: flex-start; gap: 2px; padding: 2px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px"]],["\n",["a",[["href","kz.html"],["lang","kk"],["hreflang","kk"],["style","display: flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.66); text-decoration: none"]],["KZ"]],"\n",["span",[["aria-current","page"],["style","display: flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 14px; font-weight: 600; color: #FFFFFF; background: rgba(255,255,255,0.14)"]],["RU"]],"\n",["a",[["href","en.html"],["lang","en"],["hreflang","en"],["style","display: flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.66); text-decoration: none"]],["EN"]],"\n"]],"\n",["a",[["href","tel:+77781244486"],["onclick","{{onTel}}"],["style","color: #FFFFFF; text-decoration: none; font-size: 20px; font-weight: 600; padding: 6px 0"]],["+7 778 124 44 86"]],"\n",["a",[["class","btn"],["href","#contacts"],["onclick","{{closeMenu}}"],["style","display: flex; align-items: center; justify-content: center; min-height: 54px; background: {{accent}}; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 4px; box-shadow: 0 10px 30px rgba(208,32,46,0.35)"]],["Запросить КП"]],"\n"]],"\n"]],"\n"]],"\n\n",["div",[["style","background: radial-gradient(1100px 760px at 74% 52%, {{t.glow}} 0%, {{t.alt}} 46%, {{t.deep}} 100%)"]],["\n",["section",[["id","hero"],["aria-labelledby","hero-title"]],["\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(40px, 6vw, 88px) clamp(20px, 4vw, 48px) clamp(64px, 9vw, 128px); display: flex; flex-wrap: wrap; align-items: center; gap: 48px 64px"]],["\n",["div",[["style","flex: 1.15 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px"]],["\n",["p",[["style","margin: 0; font-size: 16px; color: rgba(255,255,255,0.66)"]],["Завод полимерных труб в Таразе. Работаем с 2009 года."]],"\n",["h1",[["id","hero-title"],["class","sheen"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 88px); line-height: 1.1; letter-spacing: -0.02em; color: #E6E9EC; background: linear-gradient(105deg, rgba(255,255,255,0) 42%, rgba(255,255,255,0.95) 50%, rgba(255,255,255,0) 58%), linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 250% 100%, 100% 1.1em; background-repeat: no-repeat, repeat; background-position: 0% 0, 0 0; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["От трубы",["br",[],[]],"до сети"]],"\n",["p",[["style","margin: 0; max-width: 34em; font-size: clamp(17px, 1.4vw, 19px); line-height: 1.6; color: rgba(255,255,255,0.78)"]],["Трубы из полиэтилена, полипропилена и ПВХ диаметром от 20 до 630 мм. Строим волоконно-оптические линии под ключ: от защитной трубы с нашего завода до кабеля в земле."]],"\n",["div",[["class","cta-row"],["style","display: flex; flex-wrap: wrap; gap: 12px"]],["\n",["a",[["class","btn"],["href","#contacts"],["style","background: {{accent}}; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 16px 26px; border-radius: 2px; box-shadow: 0 10px 30px rgba(208,32,46,0.35)"]],["Запросить КП"]],"\n",["a",[["class","ghost"],["href","#products"],["style","border: 1px solid rgba(255,255,255,0.42); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 500; padding: 15px 25px; border-radius: 2px"]],["Смотреть продукцию"]],"\n"]],"\n",["a",[["class","navd"],["href","#certs"],["style","align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; padding: 6px 0; color: rgba(255,255,255,0.72); text-decoration: none; font-size: 15px"]],[["svg",[["width","20"],["height","20"],["viewbox","0 0 24 24"],["fill","none"],["stroke","#34C759"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"]],[["path",[["d","M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"]],[]],["path",[["d","M8.5 12l2.5 2.5 4.5-5"]],[]]]],"Сертифицировано: ISO 9001 и ГОСТ 18599-2001"]],"\n"]],"\n\n",["div",[["style","flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 28px"]],["\n",["div",[["aria-hidden","true"],["style","position: relative; width: 100%; max-width: 500px; aspect-ratio: 1 / 1; margin: 0 auto"]],["\n",["sc-if",[["value","{{show2d}}"],["hint-placeholder-val","{{ true }}"]],["\n",["div",[["style","position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed rgba(255,255,255,0.12)"]],[]],"\n",["div",[["style","position: absolute; top: 0; bottom: 0; left: 50%; border-left: 1px dashed rgba(255,255,255,0.12)"]],[]],"\n",["div",[["style","position: absolute; left: 50%; top: 50%; width: {{pipeW}}%; aspect-ratio: 1 / 1; border-radius: 50%; background: conic-gradient(from 210deg, #5D666F, #FFFFFF 10%, #8E98A1 22%, #DDE2E6 34%, #4F5861 48%, #F7F9FA 62%, #7F8993 76%, #E4E8EB 88%, #5D666F); box-shadow: 0 0 90px rgba(190,205,220,0.22), 0 24px 60px rgba(0,0,0,0.6), inset 0 0 0 1px rgba(255,255,255,0.5); transform: translate(-50%, -50%); transition: width 0.35s cubic-bezier(0.2, 0.7, 0.2, 1)"]],[]],"\n",["div",[["style","position: absolute; left: 50%; top: 50%; width: {{boreW}}%; aspect-ratio: 1 / 1; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #000000 0%, #0D1013 55%, #262C32 88%, #3B434A 100%); box-shadow: inset 0 4px 14px rgba(0,0,0,0.7); transform: translate(-50%, -50%); transition: width 0.35s cubic-bezier(0.2, 0.7, 0.2, 1)"]],[]],"\n",["sc-for",[["list","{{rings}}"],["as","ring"],["hint-placeholder-count","24"]],["\n",["div",[["class","ring"],["style","position: absolute; left: 50%; top: 50%; width: {{ring.w}}%; aspect-ratio: 1 / 1; border-radius: 50%; border: 1px solid {{ring.c}}; box-sizing: border-box; transform: translate(-50%, -50%); animation-delay: {{ring.delay}}ms"]],[]],"\n"]],"\n"]],"\n",["canvas",[["ref","{{refs.gl}}"],["style","position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; opacity: {{glOpacity}}; transition: opacity 0.6s ease"]],[]],"\n"]],"\n",["div",[["style","width: 100%; max-width: 500px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px"]],["\n",["p",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 40px; line-height: 1; color: #FFFFFF"]],["Ø {{dLabel}}",["span",[["style","font-size: 18px; font-weight: 500; margin-left: 8px"]],["мм"]]]],"\n",["p",[["class","readout"],["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66); text-align: right"]],["Стенка {{eLabel}} мм",["br",[],[]],"Внутренний диаметр {{boreLabel}} мм"]],"\n"]],"\n",["label",[["for","dia"],["style","font-size: 14px; color: rgba(255,255,255,0.66)"]],["Выберите диаметр. Стенка по ГОСТ 18599-2001, SDR 11"]],"\n",["input",[["id","dia"],["type","range"],["min","0"],["max","23"],["step","1"],["value","{{idx}}"],["onchange","{{onDia}}"],["aria-valuetext","{{dText}}"],["style","width: 100%; height: 44px; margin: 0; accent-color: {{accent}}; cursor: pointer"]],[]],"\n",["div",[["aria-hidden","true"],["style","display: flex; justify-content: space-between; font-size: 13px; color: rgba(255,255,255,0.66)"]],[["span",[],["20 мм"]],["span",[],["630 мм"]]]],"\n",["sc-if",[["value","{{glHint}}"],["hint-placeholder-val","{{ false }}"]],[["p",[["style","margin: 0; font-size: 13px; color: rgba(255,255,255,0.58)"]],["Потяните трубу, чтобы повернуть"]]]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","products"],["aria-labelledby","products-title"],["style","background: {{t.alt}}"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px)"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 64px; margin-bottom: 40px"]],["\n",["h2",[["id","products-title"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["Продукция"]],"\n",["p",[["style","margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.70)"]],["Трубы и фитинги для воды, газа, канализации и сетей связи. Назначение видно по самой трубе: синяя полоса — вода, жёлтая — газ, оранжевая труба — кабель связи."]],"\n"]],"\n\n",["ul",[["id","products-list"],["ref","{{refs.products}}"],["class","{{clsProducts}}"],["style","list-style: none; margin: 0; padding: 0; border-bottom: 1px solid rgba(255,255,255,0.10)"]],["\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 0ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; overflow: hidden; background: linear-gradient(180deg, #7A838B 0%, #3A4046 22%, #1C2024 55%, #0E1012 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.10)"]],["\n",["div",[["style","position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: #3D82D1"]],[]],"\n"]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #050607; border: 4px solid #7A838B; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Трубы ПЭ100 для водоснабжения"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Напорные наружные сети холодного водоснабжения."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: #FFFFFF"]],["Ø 20–630 мм",["br",[],[]],"ГОСТ 18599-2001"]],"\n",["sc-if",[["value","{{inCart.water}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.water}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.water}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 90ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; overflow: hidden; background: linear-gradient(180deg, #7A838B 0%, #3A4046 22%, #1C2024 55%, #0E1012 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.10)"]],["\n",["div",[["style","position: absolute; left: 0; right: 0; top: 11px; height: 4px; background: #E8B400"]],[]],"\n"]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #050607; border: 4px solid #7A838B; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Трубы ПЭ для газопроводов"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Подземные газораспределительные сети."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[диаметры и ГОСТ]"]],"\n",["sc-if",[["value","{{inCart.gas}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.gas}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.gas}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 180ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; background: linear-gradient(180deg, #FFB673 0%, #E8731F 42%, #A9490B 100%); box-shadow: 0 0 26px rgba(232,115,31,0.25)"]],[]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #2A1405; border: 4px solid #F59A48; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Защитная труба ЗПТ для ВОЛС"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Канал для задувки оптического кабеля. Эту же трубу мы сами прокладываем на объектах."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[диаметры и ГОСТ]"]],"\n",["sc-if",[["value","{{inCart.duct}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.duct}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.duct}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 270ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; background: linear-gradient(180deg, #FFFFFF 0%, #E3E6E8 40%, #A9B0B6 100%)"]],[]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #5E666D; border: 4px solid #EEF0F2; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Трубы ПП-R"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Внутренний водопровод и отопление."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[диаметры и ГОСТ]"]],"\n",["sc-if",[["value","{{inCart.ppr}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.ppr}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.ppr}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 360ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; background: linear-gradient(180deg, #E08A5C 0%, #A9532D 42%, #6A3018 100%)"]],[]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #220F06; border: 4px solid #D27B50; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Трубы ПВХ"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Канализационные сети."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[диаметры и ГОСТ]"]],"\n",["sc-if",[["value","{{inCart.pvc}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.pvc}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.pvc}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 44px; animation-delay: 450ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 0; bottom: 0; border-radius: 9px / 22px; background: linear-gradient(180deg, rgba(255,255,255,0.30) 0%, rgba(255,255,255,0) 35%, rgba(0,0,0,0.5) 100%), repeating-linear-gradient(90deg, #4A5157 0px, #4A5157 7px, #16191B 7px, #16191B 12px)"]],[]],"\n",["div",[["style","position: absolute; left: 0; top: 0; width: 18px; height: 44px; border-radius: 50%; background: #050607; border: 4px solid #7A838B; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Гофрированные трубы"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Безнапорная канализация и дренаж."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[диаметры и ГОСТ]"]],"\n",["sc-if",[["value","{{inCart.corr}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.corr}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.corr}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n",["li",[["style","display: flex; flex-wrap: wrap; align-items: center; gap: 18px 48px; padding: 26px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["class","pipe-g ex"],["aria-hidden","true"],["style","flex: 0 1 300px; min-width: 180px; position: relative; height: 56px; animation-delay: 540ms"]],["\n",["div",[["style","position: absolute; left: 9px; right: 0; top: 6px; bottom: 6px; border-radius: 9px / 22px; background: linear-gradient(180deg, #7A838B 0%, #3A4046 22%, #1C2024 55%, #0E1012 100%); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.10)"]],[]],"\n",["div",[["style","position: absolute; left: 0; top: 6px; width: 18px; height: 44px; border-radius: 50%; background: #050607; border: 4px solid #7A838B; box-sizing: border-box"]],[]],"\n",["div",[["style","position: absolute; left: 42%; width: 22%; top: 0; bottom: 0; border-radius: 4px; background: linear-gradient(180deg, #F3F5F7 0%, #9AA3AC 30%, #5D666F 55%, #C9CFD5 85%, #7F8993 100%); box-shadow: 0 6px 14px rgba(0,0,0,0.5)"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px"]],["\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Фитинги для ПЭ-труб"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["Муфты, отводы, тройники и переходы под наши трубы."]],"\n"]],"\n",["div",[["style","flex: 0 1 220px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.66)"]],["[типоразмеры]"]],"\n",["sc-if",[["value","{{inCart.fit}}"],["hint-placeholder-val","{{ false }}"]],[["a",[["class","addbtn on"],["href","#contacts"]],["✓ В заявке"]]]],"\n",["sc-if",[["value","{{notCart.fit}}"],["hint-placeholder-val","{{ true }}"]],[["button",[["class","addbtn"],["type","button"],["onclick","{{add.fit}}"]],["+ В заявку"]]]],"\n"]],"\n"]],"\n\n"]],"\n\n",["div",[["class","cta-row"],["style","display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: 40px"]],["\n",["p",[["style","margin: 0; max-width: 34em; font-size: 18px; line-height: 1.55; color: #FFFFFF"]],["Пришлите спецификацию проекта — посчитаем объём, цену и срок поставки."]],"\n",["a",[["class","ghost"],["href","#contacts"],["style","border: 1px solid rgba(255,255,255,0.42); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; padding: 15px 25px; border-radius: 2px"]],["Запросить КП"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","calc"],["aria-labelledby","calc-title"],["style","background: radial-gradient(900px 600px at 82% 10%, {{t.glow}} 0%, {{t.alt}} 58%, {{t.deep}} 100%)"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px)"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 64px; margin-bottom: 40px"]],["\n",["h2",[["id","calc-title"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["Калькулятор трубы"]],"\n",["p",[["style","margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.78)"]],["Посчитайте вес партии, количество бухт или отрезков и транспорт, а затем добавьте результат в заявку одним нажатием."]],"\n"]],"\n",["div",[["style","display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch"]],["\n\n",["div",[["style","flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding: clamp(20px, 3vw, 32px); background: linear-gradient(180deg, {{t.card}} 0%, {{t.alt}} 100%); border: 1px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 30px 60px rgba(0,0,0,0.35)"]],["\n",["div",[["style","display: flex; flex-direction: column; gap: 4px"]],["\n",["p",[["style","margin: 0; font-size: 14px; color: rgba(255,255,255,0.66)"]],["Труба"]],"\n",["p",[["style","margin: 0; font-size: 17px; font-weight: 600; color: #FFFFFF"]],["Напорная ПЭ100, ГОСТ 18599-2001"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","c-dia"],["style","font-size: 14px; color: rgba(255,255,255,0.66)"]],["Наружный диаметр"]],"\n",["div",[["style","position: relative"]],["\n",["select",[["id","c-dia"],["value","{{cIdxStr}}"],["onchange","{{onCDia}}"],["style","width: 100%; height: 52px; padding: 0 44px 0 14px; font-size: 17px; font-weight: 600; color: #FFFFFF; background: rgba(0,0,0,0.28); border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; appearance: none; -webkit-appearance: none; cursor: pointer; box-sizing: border-box"]],["\n",["sc-for",[["list","{{diaOpts}}"],["as","o"],["hint-placeholder-count","24"]],[["option",[["value","{{o.v}}"],["style","color: #111111; background: #FFFFFF"]],["{{o.label}}"]]]],"\n"]],"\n",["svg",[["aria-hidden","true"],["width","18"],["height","18"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["style","position: absolute; right: 14px; top: 17px; color: rgba(255,255,255,0.7); pointer-events: none"]],[["path",[["d","M6 9l6 6 6-6"]],[]]]],"\n"]],"\n"]],"\n",["div",[["role","group"],["aria-labelledby","c-sdr-label"],["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["p",[["id","c-sdr-label"],["style","margin: 0; font-size: 14px; color: rgba(255,255,255,0.66)"]],["SDR и рабочее давление"]],"\n",["div",[["style","display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"]],["\n",["button",[["class","seg"],["type","button"],["aria-pressed","{{s11.pressed}}"],["onclick","{{setSdr11}}"],["style","display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 56px; padding: 8px 14px; border: 1px solid {{s11.bd}}; border-radius: 2px; background: {{s11.bg}}; color: #FFFFFF; cursor: pointer; text-align: left"]],["\n",["span",[["style","font-size: 16px; font-weight: 600"]],["SDR 11"]],["span",[["style","font-size: 13px; color: rgba(255,255,255,0.7)"]],["16 бар"]],"\n"]],"\n",["button",[["class","seg"],["type","button"],["aria-pressed","{{s17.pressed}}"],["disabled","{{s17.disabled}}"],["onclick","{{setSdr17}}"],["style","display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 56px; padding: 8px 14px; border: 1px solid {{s17.bd}}; border-radius: 2px; background: {{s17.bg}}; color: #FFFFFF; cursor: pointer; text-align: left"]],["\n",["span",[["style","font-size: 16px; font-weight: 600"]],["SDR 17"]],["span",[["style","font-size: 13px; color: rgba(255,255,255,0.7)"]],["10 бар"]],"\n"]],"\n"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","c-len"],["style","font-size: 14px; color: rgba(255,255,255,0.66)"]],["Длина, м"]],"\n",["input",[["id","c-len"],["type","text"],["inputmode","numeric"],["autocomplete","off"],["value","{{cLenStr}}"],["onchange","{{onCLen}}"],["style","height: 52px; padding: 0 14px; font-size: 17px; font-weight: 600; color: #FFFFFF; background: rgba(0,0,0,0.28); border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; box-sizing: border-box"]],[]],"\n",["div",[["style","display: flex; flex-wrap: wrap; gap: 8px"]],["\n",["sc-for",[["list","{{lenChips}}"],["as","ch"],["hint-placeholder-count","4"]],["\n",["button",[["class","seg"],["type","button"],["aria-pressed","{{ch.pressed}}"],["onclick","{{ch.on}}"],["style","min-height: 40px; padding: 0 14px; border: 1px solid {{ch.bd}}; border-radius: 999px; background: {{ch.bg}}; color: #FFFFFF; font-size: 14px; font-weight: 500; cursor: pointer"]],["{{ch.label}}"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["div",[["style","flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; padding: clamp(20px, 3vw, 32px); background: linear-gradient(160deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 60%); border: 1px solid rgba(255,255,255,0.22); box-shadow: inset 0 1px 0 rgba(255,255,255,0.25)"]],["\n",["dl",[["aria-live","polite"],["style","margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 1px; background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Толщина стенки"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.8vw, 24px); line-height: 1.2; color: #FFFFFF"]],["{{c.wall}}"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Рабочее давление"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.8vw, 24px); line-height: 1.2; color: #FFFFFF"]],["{{c.pressure}}"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Вес 1 метра"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.8vw, 24px); line-height: 1.2; color: #FFFFFF"]],["{{c.kgm}}"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Вес партии"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.8vw, 24px); line-height: 1.2; color: #FFFFFF"]],["{{c.total}}"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Поставка"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(16px, 1.5vw, 20px); line-height: 1.3; color: #FFFFFF"]],["{{c.supply}}"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 6px; padding: 16px; background: {{t.alt}}"]],["\n",["dt",[["style","font-size: 13px; color: rgba(255,255,255,0.66)"]],["Транспорт"]],"\n",["dd",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(16px, 1.5vw, 20px); line-height: 1.3; color: #FFFFFF"]],["{{c.trucks}}"]],"\n"]],"\n"]],"\n",["p",[["style","margin: 0; font-size: 13px; line-height: 1.55; color: rgba(255,255,255,0.62)"]],["Расчёт ориентировочный: плотность ПЭ100 0,95 г/см³, фура 20 т, кузов 13,6 м. Точный вес, наличие и цену укажем в коммерческом предложении."]],"\n",["button",[["class","btn"],["type","button"],["onclick","{{addCalc}}"],["disabled","{{c.noAdd}}"],["style","margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 24px; border: 0; border-radius: 2px; background: {{accent}}; color: #FFFFFF; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 30px rgba(208,32,46,0.35)"]],["\n",["svg",[["width","18"],["height","18"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2.2"],["stroke-linecap","round"],["aria-hidden","true"]],[["path",[["d","M12 5v14M5 12h14"]],[]]]],"\nДобавить в заявку\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","fiber"],["aria-labelledby","fiber-title"],["style","background: radial-gradient(1000px 620px at 18% 0%, {{t.glow}} 0%, {{t.alt}} 58%, {{t.deep}} 100%)"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px)"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 64px"]],["\n",["h2",[["id","fiber-title"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["ВОЛС под ключ"]],"\n",["p",[["style","margin: 0; max-width: 36em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.78)"]],["Обычно трубу везёт один подрядчик, прокладывает другой, кабель задувает третий. У нас весь цикл в одних руках: один договор, один ответственный, один срок."]],"\n"]],"\n\n",["ol",[["id","fiber-steps"],["ref","{{refs.fiber}}"],["class","steps {{clsFiber}}"]],["\n",["li",[],["\n",["div",[["class","bar"],["aria-hidden","true"],["style","animation-delay: 0ms"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.66)"]],["1"]],"\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Производим трубу"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)"]],["Защитная труба ЗПТ выходит с нашего завода в Таразе в нужном объёме и по графику стройки."]],"\n"]],"\n",["li",[],["\n",["div",[["class","bar"],["aria-hidden","true"],["style","animation-delay: 450ms"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.66)"]],["2"]],"\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Прокладываем кабелеукладчиком"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)"]],["Укладываем трубу в грунт без ручной траншеи: быстрее и с меньшим объёмом земляных работ."]],"\n"]],"\n",["li",[],["\n",["div",[["class","bar"],["aria-hidden","true"],["style","animation-delay: 900ms"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.66)"]],["3"]],"\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Задуваем кабель"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)"]],["Оптический кабель задуваем в уложенную трубу."]],"\n"]],"\n",["li",[],["\n",["div",[["class","bar"],["aria-hidden","true"],["style","animation-delay: 1350ms"]],[]],"\n",["span",[["style","font-family: 'Unbounded', Verdana, sans-serif; font-size: 15px; font-weight: 500; color: rgba(255,255,255,0.66)"]],["4"]],"\n",["h3",[["style","margin: 0; font-size: 20px; font-weight: 600; line-height: 1.3; color: #FFFFFF"]],["Сдаём линию"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)"]],["Монтаж муфт, измерения и исполнительная документация."]],"\n"]],"\n"]],"\n\n",["p",[["style","margin: 48px 0 0; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)"]],["Кроме ВОЛС, выполняем работы по сетям связи и СЦБ на железной дороге."]],"\n"]],"\n"]],"\n\n",["section",[["id","projects"],["aria-labelledby","projects-title"],["style","background: {{t.alt}}"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px)"]],["\n",["h2",[["id","projects-title"],["style","margin: 0 0 40px; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["Ключевой проект"]],"\n\n",["article",[["style","display: flex; flex-wrap: wrap; gap: 40px 64px; background: linear-gradient(180deg, {{t.card}} 0%, {{t.alt}} 100%); border: 1px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 30px 60px rgba(0,0,0,0.45); padding: clamp(20px, 4vw, 48px)"]],["\n",["div",[["style","flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px"]],["\n",["p",[["style","margin: 0; align-self: flex-start; font-size: 14px; font-weight: 500; padding: 7px 14px; border-radius: 999px; color: #FFFFFF; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16)"]],["В работе, 2026"]],"\n",["h3",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.2; color: #FFFFFF"]],["Железная дорога Аягоз – Бахты"]],"\n",["p",[["style","margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.72)"]],["Новая двухпутная линия длиной 272 км в Абайской области и третий железнодорожный переход на границе с Китаем. Запуск запланирован на 2027 год."]],"\n",["dl",[["style","margin: 0; display: flex; flex-direction: column"]],["\n",["div",[["style","display: grid; grid-template-columns: minmax(100px, 0.45fr) 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Заказчик"]],"\n",["dd",[["style","margin: 0; font-size: 16px; line-height: 1.5; color: #FFFFFF"]],["Филиал China Harbour Engineering Company Ltd. в Казахстане"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(100px, 0.45fr) 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Наша часть"]],"\n",["dd",[["style","margin: 0; font-size: 16px; line-height: 1.5; color: #FFFFFF"]],["Поставка ПЭ-труб и фитингов для кабельной канализации. Строительство сетей связи и СЦБ."]],"\n"]],"\n"]],"\n"]],"\n\n",["div",[["style","flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 20px"]],["\n",["div",[["id","project-map"],["ref","{{refs.map}}"],["class","{{clsMap}}"],["role","img"],["aria-label","Карта Казахстана: линия Аягоз – Бахты длиной 272 километра у границы с Китаем, труба для неё идёт с нашего завода в Таразе"],["style","position: relative; width: 100%; max-width: 600px; margin: 0 auto; height: 0; padding-bottom: 55.40%"]],["\n",["svg",[["viewbox","0 0 1000 554"],["aria-hidden","true"],["focusable","false"],["style","position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible"]],["\n",["defs",[],["\n",["lineargradient",[["id","kzFill"],["x1","0"],["y1","0"],["x2","0"],["y2","1"]],[["stop",[["offset","0"],["stop-color","#FFFFFF"],["stop-opacity","0.13"]],[]],["stop",[["offset","1"],["stop-color","#FFFFFF"],["stop-opacity","0.05"]],[]]]],"\n",["mask",[["id","kzShipMask"],["maskunits","userSpaceOnUse"],["x","0"],["y","0"],["width","1000"],["height","554"]],[["path",[["class","kz-draw kz-ship-m"],["d","M605.6 459.4Q674.3 268.2 823 278.2"],["pathlength","1"],["fill","none"],["stroke","#FFFFFF"],["stroke-width","20"],["stroke-linecap","round"]],[]]]],"\n"]],"\n",["path",[["class","kz-land"],["d","M97.7 389.4L95.6 390.2L93.2 386.4L94.8 381.8L96.1 382.1L94.2 386.0ZM100.8 385.2L99.9 385.7L99.4 383.4L100.4 381.5L101.7 381.2ZM157.6 369.5L154.6 367.2L155.9 365.3L157.1 365.6ZM595.4 482.8L589.8 485.6L586.7 490.4L582.7 488.9L575.0 498.1L564.6 503.4L557.6 509.9L552.5 512.3L550.3 514.4L548.4 520.2L538.7 531.9L538.5 541.0L534.7 541.1L525.9 534.3L527.5 526.4L523.2 520.5L496.4 522.4L493.9 521.1L488.8 491.9L477.0 491.5L479.3 456.2L472.1 460.3L464.8 444.7L459.4 440.9L450.6 430.2L439.5 436.1L409.9 433.3L380.7 438.2L360.8 414.0L357.2 405.9L298.4 364.3L236.5 384.4L236.6 515.9L226.3 518.1L223.6 516.9L219.1 511.1L209.7 492.9L192.1 479.7L181.7 481.0L166.6 486.4L153.1 499.5L152.3 488.1L156.1 476.3L155.6 464.4L153.1 462.3L147.8 463.0L145.7 460.5L138.9 460.5L132.0 450.2L124.4 449.6L124.5 438.6L118.8 429.0L113.2 413.1L109.8 410.5L101.2 408.3L99.4 403.5L100.5 399.2L103.1 397.6L113.9 397.5L121.5 402.1L130.3 401.0L127.6 398.4L124.7 397.8L118.7 390.9L117.5 387.0L123.2 379.9L127.3 371.4L130.2 371.9L134.9 369.9L151.5 369.7L163.1 372.8L170.0 372.3L161.3 366.4L159.8 363.7L168.5 341.5L166.7 331.3L169.3 324.4L166.9 317.7L163.2 314.2L152.8 312.9L144.5 318.7L141.5 316.0L135.1 314.9L132.0 311.4L121.5 308.6L107.3 316.7L103.4 316.9L90.6 327.1L77.7 329.8L78.0 333.6L76.2 332.7L74.3 334.6L74.9 336.3L59.4 327.7L57.4 323.3L58.8 321.3L66.5 323.1L68.2 322.4L68.4 320.6L59.8 303.2L49.4 287.1L48.0 285.8L33.0 283.8L28.4 286.0L23.6 278.6L24.3 272.1L23.0 268.4L13.3 261.9L12.0 256.2L14.2 247.9L22.2 235.5L16.7 227.7L18.7 215.9L21.2 210.3L27.4 205.0L28.5 197.3L30.4 193.7L35.7 190.2L41.8 195.0L53.4 210.1L55.8 211.2L63.6 207.6L65.6 204.6L60.3 183.1L64.7 183.5L77.1 174.6L81.3 166.2L89.1 164.6L99.2 158.9L112.4 143.1L121.2 146.1L123.8 147.9L125.6 152.2L131.9 151.9L141.4 145.1L146.5 143.8L149.2 144.8L154.9 152.0L173.3 152.0L178.0 154.9L181.7 160.2L188.1 163.5L192.5 167.8L199.3 177.1L200.5 184.1L202.5 185.9L204.8 181.4L202.3 171.2L204.6 168.8L210.0 171.3L221.8 181.2L229.6 184.2L238.4 179.5L240.6 174.8L248.9 168.5L252.0 170.0L261.4 166.9L265.4 168.0L271.7 173.3L276.8 172.0L281.2 166.0L293.7 167.0L298.2 170.3L306.3 180.2L319.9 182.8L321.6 184.2L321.6 187.4L328.5 184.2L332.0 176.4L334.4 174.6L339.9 179.9L343.2 180.7L355.6 180.2L366.3 174.3L371.0 161.0L370.3 157.6L365.7 153.4L357.4 151.6L356.3 150.0L344.2 145.9L342.3 141.5L333.7 135.8L343.2 128.9L349.1 128.0L355.5 123.4L356.5 119.3L352.7 113.0L352.3 106.8L358.1 98.6L366.6 97.8L380.3 99.6L383.0 97.4L381.3 93.7L372.8 89.4L361.8 87.3L360.9 85.5L362.4 81.7L366.6 81.3L369.8 78.9L368.3 76.8L363.0 77.9L356.5 75.3L359.7 70.6L360.5 63.1L364.9 60.0L379.3 63.7L381.9 61.7L392.9 61.3L396.1 59.3L406.7 58.0L409.5 55.7L425.3 53.3L433.6 49.3L439.9 48.0L444.5 49.2L451.2 47.6L455.0 49.6L456.7 48.8L458.6 43.3L464.3 39.4L469.8 39.6L474.8 36.9L475.8 38.2L482.1 37.9L517.4 30.5L520.7 28.0L528.5 26.8L530.6 24.1L529.7 20.2L537.4 18.6L548.2 12.0L560.6 13.2L577.1 20.1L584.4 15.9L590.4 15.0L594.6 21.4L601.1 40.3L600.4 48.8L597.9 52.4L598.9 54.2L604.8 56.1L620.8 54.4L625.1 50.1L630.0 57.4L631.3 63.9L634.7 61.9L634.2 58.5L635.6 57.0L642.6 58.0L650.2 63.3L653.8 63.1L660.6 59.5L661.7 60.3L660.9 64.3L654.2 68.5L652.0 72.3L651.4 76.2L654.4 81.6L660.1 77.0L665.3 75.4L673.6 76.9L677.1 80.2L679.4 74.4L688.6 68.0L693.8 68.0L697.9 65.6L701.6 62.9L703.1 58.6L709.2 57.6L722.9 50.6L728.4 49.7L736.6 46.0L732.2 56.6L726.7 56.3L728.2 60.9L761.1 87.9L799.7 151.6L812.1 177.3L814.0 177.9L814.5 175.0L817.7 172.4L822.6 171.1L823.2 162.7L830.1 158.8L833.4 159.1L835.6 162.4L839.5 162.4L838.1 170.4L845.7 170.8L847.6 178.5L858.8 177.6L862.7 179.6L872.2 179.0L878.6 173.1L884.8 172.9L888.2 169.7L892.9 169.5L907.0 177.3L912.5 186.4L916.0 196.5L922.8 197.8L932.0 202.9L932.3 208.9L937.9 218.8L941.2 218.5L954.7 221.2L955.6 223.0L960.6 223.0L970.9 213.4L973.8 214.1L971.3 220.7L973.4 220.9L975.7 223.4L980.2 230.6L985.8 233.1L988.0 237.8L981.4 236.9L975.7 239.1L973.8 243.1L973.5 251.7L969.4 257.8L950.3 262.9L944.9 279.7L948.0 303.4L943.9 310.3L937.9 311.3L927.2 318.6L924.3 313.6L916.5 312.7L908.7 313.6L901.4 311.8L886.5 305.0L885.0 305.9L883.8 313.7L868.0 362.9L868.2 365.5L875.0 369.0L875.3 373.7L872.9 379.7L866.8 376.4L860.1 378.4L857.2 377.7L852.9 371.7L832.9 379.5L827.7 379.7L813.9 384.0L809.4 388.4L812.4 391.5L818.5 391.0L824.0 394.4L821.5 396.5L820.9 400.3L820.9 416.5L828.0 435.6L829.3 440.6L828.4 444.7L831.3 450.1L830.4 452.2L827.2 451.2L821.8 454.3L821.6 456.8L825.5 459.0L825.3 460.4L818.4 463.1L817.3 465.4L816.3 469.3L818.6 483.2L817.5 484.8L810.6 476.9L798.8 474.3L791.5 463.9L785.7 463.9L777.1 460.7L765.0 460.9L746.2 459.0L740.2 456.8L728.8 458.8L711.5 458.2L707.8 462.5L701.3 461.7L688.2 456.6L673.6 447.2L672.1 448.9L667.4 448.8L658.0 455.7L654.7 470.4L656.5 477.0L651.4 473.6L641.2 471.6L638.7 468.8L627.3 464.5L614.9 462.3L602.9 465.4L597.3 472.5L594.1 479.5Z"],["fill","url(#kzFill)"],["stroke","rgba(255,255,255,0.6)"],["stroke-width","1.4"],["stroke-linejoin","round"],["vector-effect","non-scaling-stroke"]],[]],"\n",["path",[["d","M605.6 459.4Q674.3 268.2 823 278.2"],["mask","url(#kzShipMask)"],["fill","none"],["stroke","#E8731F"],["stroke-width","8"],["stroke-linecap","round"],["stroke-dasharray","1 17"]],[]],"\n",["path",[["class","kz-draw kz-route"],["d","M823 278.2L877.9 324.8"],["pathlength","1"],["fill","none"],["stroke","#FFFFFF"],["stroke-width","9"],["stroke-linecap","round"]],[]],"\n"]],"\n",["div",[["class","kz-pin p1"],["aria-hidden","true"],["style","left: 60.56%; top: 82.93%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border: 3px solid #FFFFFF; background: #E8731F; box-shadow: 0 0 14px rgba(232,115,31,0.7)"]],[]],"\n",["div",[["class","kz-pin p2"],["aria-hidden","true"],["style","left: 82.30%; top: 50.21%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border: 3px solid #DDE2E7; background: {{t.deep}}"]],[]],"\n",["div",[["class","kz-pin p3"],["aria-hidden","true"],["style","left: 87.79%; top: 58.63%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border: 3px solid #DDE2E7; background: {{accent}}; box-shadow: 0 0 16px rgba(208,32,46,0.6)"]],[]],"\n",["p",[["class","kz-lbl l1"],["aria-hidden","true"],["style","right: calc(39.44% + 14px); top: 82.93%; transform: translateY(-50%); text-align: right; text-shadow: 0 0 10px {{t.deep}}, 0 0 4px {{t.deep}}, 0 1px 2px {{t.deep}}"]],["Тараз",["span",[["style","font-weight: 400; color: rgba(255,255,255,0.72)"]],["наш завод"]]]],"\n",["p",[["class","kz-lbl l2"],["aria-hidden","true"],["style","right: calc(17.70% + 13px); top: 50.21%; transform: translateY(-50%); text-align: right; text-shadow: 0 0 10px {{t.deep}}, 0 0 4px {{t.deep}}, 0 1px 2px {{t.deep}}"]],["Аягоз"]],"\n",["p",[["class","kz-lbl l3"],["aria-hidden","true"],["style","right: 0; top: calc(58.63% + 14px); text-align: right; text-shadow: 0 0 10px {{t.deep}}, 0 0 4px {{t.deep}}, 0 1px 2px {{t.deep}}"]],["Бахты",["span",[["style","font-weight: 400; color: rgba(255,255,255,0.66)"]],["граница с Китаем"]]]],"\n"]],"\n",["ul",[["aria-hidden","true"],["style","list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 28px; font-size: 14px; color: rgba(255,255,255,0.72)"]],["\n",["li",[["style","display: flex; align-items: center; gap: 10px"]],[["span",[["style","width: 26px; height: 4px; border-radius: 2px; background: #FFFFFF"]],[]],"Аягоз – Бахты, 272 км"]],"\n",["li",[["style","display: flex; align-items: center; gap: 10px"]],[["span",[["style","width: 26px; height: 4px; background: repeating-linear-gradient(90deg, #E8731F 0px, #E8731F 4px, rgba(232,115,31,0) 4px, rgba(232,115,31,0) 8px)"]],[]],"Поставка трубы из Тараза"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","about"],["aria-labelledby","about-title"],["style","background: radial-gradient(900px 600px at 85% 20%, {{t.glow}} 0%, {{t.alt}} 60%, {{t.deep}} 100%)"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 40px 80px"]],["\n",["div",[["style","flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px"]],["\n",["h2",[["id","about-title"],["style","margin: 0 0 8px; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["О компании"]],"\n",["p",[["style","margin: 0; max-width: 34em; font-size: 18px; line-height: 1.6; color: #FFFFFF"]],["ТОО «I.M.-Partner» с 2009 года производит полимерные трубы в Таразе и строит на них инженерные сети."]],"\n",["p",[["style","margin: 0; max-width: 34em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.72)"]],["Своё производство даёт нам контроль над сроками и качеством трубы, своя бригада — над тем, как она ляжет в землю. Работаем напрямую с генеральными подрядчиками инфраструктурных проектов."]],"\n"]],"\n",["dl",[["style","flex: 1 1 440px; min-width: 0; margin: 0; display: flex; flex-direction: column; border-bottom: 1px solid rgba(255,255,255,0.10)"]],["\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Основана"]],"\n",["dd",[["style","margin: 0; font-size: 17px; color: #FFFFFF"]],["2009"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Производство"]],"\n",["dd",[["style","margin: 0; font-size: 17px; line-height: 1.5; color: #FFFFFF"]],["г. Тараз, ул. Ерденбека Ниеткалиева, 118А"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Команда"]],"\n",["dd",[["style","margin: 0; font-size: 17px; color: #FFFFFF"]],["25 человек"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Материалы"]],"\n",["dd",[["style","margin: 0; font-size: 17px; color: #FFFFFF"]],["ПЭ100, ПП-R, ПВХ"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Диаметры"]],"\n",["dd",[["style","margin: 0; font-size: 17px; color: #FFFFFF"]],["20–630 мм"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(110px, 0.5fr) 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],["\n",["dt",[["style","font-size: 15px; color: rgba(255,255,255,0.66)"]],["Директор"]],"\n",["dd",[["style","margin: 0; font-size: 17px; color: #FFFFFF"]],["Ирназаров Музроб Шухратович"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","certs"],["aria-labelledby","certs-title"],["style","background: radial-gradient(900px 560px at 15% 0%, {{t.glow}} 0%, {{t.deep}} 70%)"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px)"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px; margin-bottom: 48px"]],["\n",["h2",[["id","certs-title"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["Сертификаты"]],"\n",["p",[["style","margin: 0; max-width: 34em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.72)"]],["Трубы и система качества завода сертифицированы в государственной системе технического регулирования Казахстана. Оригиналы можно открыть и скачать."]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 500px), 1fr)); gap: 24px"]],["\n",["article",[["class","cert"],["style","display: flex; align-items: flex-start; gap: 28px; padding: clamp(20px, 3vw, 32px); background: linear-gradient(180deg, {{t.card}} 0%, {{t.alt}} 100%); border: 1px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 30px 60px rgba(0,0,0,0.35)"]],["\n",["button",[["class","paper p1"],["type","button"],["aria-label","Открыть сертификат соответствия на трубы ПЭ100"],["onclick","{{openCert.product}}"],["style","flex: 0 0 auto; width: clamp(120px, 13vw, 160px); padding: 0; border: 0; background: none; cursor: zoom-in"]],["\n",["img",[["src","assets/cert-pe100-thumb.jpg"],["alt",""],["width","368"],["height","520"],["style","display: block; width: 100%; height: auto; background: #FFFFFF; border-radius: 2px; box-shadow: 0 1px 0 rgba(255,255,255,0.5), 0 20px 40px rgba(0,0,0,0.5)"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px"]],["\n",["p",[["style","margin: 0; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; padding: 6px 12px; border-radius: 999px; color: #FFFFFF; background: rgba(52,199,89,0.12); border: 1px solid rgba(52,199,89,0.4)"]],[["span",[["aria-hidden","true"],["style","width: 8px; height: 8px; border-radius: 50%; background: #34C759; box-shadow: 0 0 8px rgba(52,199,89,0.8)"]],[]],"Действует до 29.05.2028"]],"\n",["h3",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.25; color: #FFFFFF"]],["Сертификат соответствия на трубы ПЭ100"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.72)"]],["Напорные трубы из ПЭ100 для водопровода диаметром от 25 до 630 мм, SDR от 9 до 41. Соответствуют ГОСТ 18599-2001 и техническому регламенту РК."]],"\n",["dl",[["style","margin: 0; display: flex; flex-direction: column"]],["\n",["div",[["style","display: grid; grid-template-columns: minmax(80px, 0.4fr) 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],[["dt",[["style","font-size: 14px; color: rgba(255,255,255,0.62)"]],["Номер"]],["dd",[["style","margin: 0; font-size: 15px; color: #FFFFFF"]],["KZ.3110317.01.01.40327"]]]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(80px, 0.4fr) 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],[["dt",[["style","font-size: 14px; color: rgba(255,255,255,0.62)"]],["Выдал"]],["dd",[["style","margin: 0; font-size: 15px; color: #FFFFFF"]],["АО «НаЦЭкС», 26.06.2025"]]]],"\n"]],"\n",["div",[["style","display: flex; flex-wrap: wrap; gap: 10px"]],["\n",["button",[["class","ghost"],["type","button"],["onclick","{{openCert.product}}"],["style","min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,0.36); border-radius: 2px; background: transparent; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer"]],["Открыть"]],"\n"]],"\n"]],"\n"]],"\n",["article",[["class","cert"],["style","display: flex; align-items: flex-start; gap: 28px; padding: clamp(20px, 3vw, 32px); background: linear-gradient(180deg, {{t.card}} 0%, {{t.alt}} 100%); border: 1px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 30px 60px rgba(0,0,0,0.35)"]],["\n",["button",[["class","paper p2"],["type","button"],["aria-label","Открыть сертификат ISO 9001"],["onclick","{{openCert.iso}}"],["style","flex: 0 0 auto; width: clamp(120px, 13vw, 160px); padding: 0; border: 0; background: none; cursor: zoom-in"]],["\n",["img",[["src","assets/cert-iso-thumb.jpg"],["alt",""],["width","368"],["height","520"],["style","display: block; width: 100%; height: auto; background: #FFFFFF; border-radius: 2px; box-shadow: 0 1px 0 rgba(255,255,255,0.5), 0 20px 40px rgba(0,0,0,0.5)"]],[]],"\n"]],"\n",["div",[["style","flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px"]],["\n",["p",[["style","margin: 0; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; padding: 6px 12px; border-radius: 999px; color: #FFFFFF; background: rgba(52,199,89,0.12); border: 1px solid rgba(52,199,89,0.4)"]],[["span",[["aria-hidden","true"],["style","width: 8px; height: 8px; border-radius: 50%; background: #34C759; box-shadow: 0 0 8px rgba(52,199,89,0.8)"]],[]],"Действует до 29.05.2028"]],"\n",["h3",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.25; color: #FFFFFF"]],["Система менеджмента качества ISO 9001"]],"\n",["p",[["style","margin: 0; font-size: 16px; line-height: 1.55; color: rgba(255,255,255,0.72)"]],["Распространяется на производство пластмассовых труб, монтаж оросительных систем и строительно-монтажные работы. Соответствует СТ РК ISO 9001-2016 (ISO 9001:2015)."]],"\n",["dl",[["style","margin: 0; display: flex; flex-direction: column"]],["\n",["div",[["style","display: grid; grid-template-columns: minmax(80px, 0.4fr) 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],[["dt",[["style","font-size: 14px; color: rgba(255,255,255,0.62)"]],["Номер"]],["dd",[["style","margin: 0; font-size: 15px; color: #FFFFFF"]],["KZ.Q.01.0318.C25.13379"]]]],"\n",["div",[["style","display: grid; grid-template-columns: minmax(80px, 0.4fr) 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.10)"]],[["dt",[["style","font-size: 14px; color: rgba(255,255,255,0.62)"]],["Выдал"]],["dd",[["style","margin: 0; font-size: 15px; color: #FFFFFF"]],["АО «НаЦЭкС», 29.05.2025"]]]],"\n"]],"\n",["div",[["style","display: flex; flex-wrap: wrap; gap: 10px"]],["\n",["button",[["class","ghost"],["type","button"],["onclick","{{openCert.iso}}"],["style","min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,0.36); border-radius: 2px; background: transparent; color: #FFFFFF; font-size: 15px; font-weight: 600; cursor: pointer"]],["Открыть"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n\n",["section",[["id","contacts"],["ref","{{refs.contacts}}"],["aria-labelledby","contacts-title"],["style","background: {{t.alt}}"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 120px) clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 40px 80px"]],["\n",["div",[["style","flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px"]],["\n",["h2",[["id","contacts-title"],["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.015em; color: #E6E9EC; background: linear-gradient(180deg, #FFFFFF 0%, #EEF1F4 40%, #C3CAD1 75%, #9EA7B0 100%); background-size: 100% 1.1em; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent"]],["Запросить коммерческое предложение"]],"\n",["p",[["style","margin: 0; max-width: 30em; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,0.72)"]],["Опишите, что нужно, или пришлите спецификацию на почту — ответим с ценой и сроком поставки."]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 20px"]],["\n",["div",[["style","display: flex; flex-direction: column; gap: 4px"]],["\n",["p",[["style","margin: 0; font-size: 15px; color: rgba(255,255,255,0.66)"]],["Телефон"]],"\n",["a",[["href","tel:+77781244486"],["onclick","{{onTel}}"],["style","color: #FFFFFF; text-decoration: none; font-size: 20px; font-weight: 600; padding: 4px 0"]],["+7 778 124 44 86"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 4px"]],["\n",["p",[["style","margin: 0; font-size: 15px; color: rgba(255,255,255,0.66)"]],["WhatsApp"]],"\n",["a",[["href","https://wa.me/77781244486"],["target","_blank"],["rel","noopener"],["style","color: #FFFFFF; text-decoration: none; font-size: 20px; font-weight: 600; padding: 4px 0"]],["Написать в WhatsApp"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 4px"]],["\n",["p",[["style","margin: 0; font-size: 15px; color: rgba(255,255,255,0.66)"]],["Почта"]],"\n",["a",[["href","mailto:i.m.partner@mail.ru"],["style","color: #FFFFFF; font-size: 20px; font-weight: 600; padding: 4px 0"]],["i.m.partner@mail.ru"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 4px"]],["\n",["p",[["style","margin: 0; font-size: 15px; color: rgba(255,255,255,0.66)"]],["Адрес производства"]],"\n",["p",[["style","margin: 0; font-size: 17px; line-height: 1.5; color: #FFFFFF"]],["Жамбылская область, г. Тараз,",["br",[],[]],"ул. Ерденбека Ниеткалиева, 118А"]],"\n"]],"\n"]],"\n"]],"\n\n",["form",[["aria-labelledby","contacts-title"],["style","flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px; background: linear-gradient(180deg, {{t.card}} 0%, {{t.alt}} 100%); border: 1px solid rgba(255,255,255,0.14); box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 30px 60px rgba(0,0,0,0.45); padding: clamp(20px, 3vw, 40px)"]],["\n",["div",[["style","display: flex; flex-direction: column; gap: 12px; padding-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.12)"]],["\n",["div",[["style","display: flex; align-items: baseline; justify-content: space-between; gap: 12px"]],["\n",["p",[["style","margin: 0; font-size: 15px; font-weight: 600; color: #FFFFFF"]],["Позиции заявки"]],"\n",["sc-if",[["value","{{hasCart}}"],["hint-placeholder-val","{{ false }}"]],[["p",[["style","margin: 0; font-size: 14px; color: rgba(255,255,255,0.66)"]],["{{cartCount}}"]]]],"\n"]],"\n",["sc-if",[["value","{{emptyCart}}"],["hint-placeholder-val","{{ true }}"]],[["p",[["style","margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,0.62)"]],["Пока пусто. Добавьте трубы из каталога или калькулятора — они появятся здесь."]]]],"\n",["sc-if",[["value","{{hasCart}}"],["hint-placeholder-val","{{ false }}"]],["\n",["ul",[["style","list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px"]],["\n",["sc-for",[["list","{{cartView}}"],["as","it"],["hint-placeholder-count","2"]],["\n",["li",[["class","cart-row"],["style","display: flex; align-items: center; gap: 10px; padding: 8px 6px 8px 14px; background: rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.12); border-radius: 2px"]],["\n",["p",[["style","flex: 1 1 auto; min-width: 0; margin: 0; font-size: 15px; line-height: 1.4; color: #FFFFFF"]],["{{it.name}}"]],"\n",["input",[["type","text"],["inputmode","numeric"],["autocomplete","off"],["aria-label","Количество"],["placeholder","кол-во"],["value","{{it.q}}"],["onchange","{{it.onQty}}"],["style","flex: 0 0 84px; width: 84px; height: 44px; padding: 0 10px; font-size: 16px; text-align: right; color: #FFFFFF; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; box-sizing: border-box"]],[]],"\n",["span",[["style","flex: 0 0 34px; font-size: 14px; color: rgba(255,255,255,0.7)"]],["{{it.unit}}"]],"\n",["button",[["class","icon-btn"],["type","button"],["aria-label","Удалить позицию"],["onclick","{{it.onRemove}}"],["style","flex: 0 0 44px; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 2px; background: transparent; color: rgba(255,255,255,0.7); cursor: pointer; transition: transform 0.15s ease"]],["\n",["svg",[["width","18"],["height","18"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["aria-hidden","true"]],[["path",[["d","M6 6l12 12M18 6L6 18"]],[]]]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n"]],"\n",["div",[["style","display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 20px"]],["\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","f-name"],["style","font-size: 15px; font-weight: 500; color: #FFFFFF"]],["ФИО"]],"\n",["input",[["id","f-name"],["value","{{form.name}}"],["onchange","{{onForm.name}}"],["type","text"],["autocomplete","name"],["style","height: 50px; padding: 0 14px; font-size: 16px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; background: rgba(0,0,0,0.28); color: #FFFFFF; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","f-company"],["style","font-size: 15px; font-weight: 500; color: #FFFFFF"]],["Компания"]],"\n",["input",[["id","f-company"],["value","{{form.company}}"],["onchange","{{onForm.company}}"],["type","text"],["autocomplete","organization"],["style","height: 50px; padding: 0 14px; font-size: 16px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; background: rgba(0,0,0,0.28); color: #FFFFFF; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","f-phone"],["style","font-size: 15px; font-weight: 500; color: #FFFFFF"]],["Телефон"]],"\n",["input",[["id","f-phone"],["value","{{form.phone}}"],["onchange","{{onForm.phone}}"],["type","tel"],["inputmode","tel"],["autocomplete","tel"],["placeholder","+7"],["style","height: 50px; padding: 0 14px; font-size: 16px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; background: rgba(0,0,0,0.28); color: #FFFFFF; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","f-email"],["style","font-size: 15px; font-weight: 500; color: #FFFFFF"]],["Почта"]],"\n",["input",[["id","f-email"],["value","{{form.email}}"],["onchange","{{onForm.email}}"],["type","email"],["inputmode","email"],["autocomplete","email"],["placeholder","name@company.kz"],["style","height: 50px; padding: 0 14px; font-size: 16px; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; background: rgba(0,0,0,0.28); color: #FFFFFF; box-sizing: border-box"]],[]],"\n"]],"\n"]],"\n",["div",[["style","display: flex; flex-direction: column; gap: 8px"]],["\n",["label",[["for","f-msg"],["style","font-size: 15px; font-weight: 500; color: #FFFFFF"]],["Что нужно"]],"\n",["textarea",[["id","f-msg"],["value","{{form.msg}}"],["onchange","{{onForm.msg}}"],["rows","5"],["placeholder","Например: труба ПЭ100 Ø 110, SDR 11, 2 км, доставка в Шымкент"],["style","padding: 12px 14px; font-size: 16px; line-height: 1.5; border: 1px solid rgba(255,255,255,0.24); border-radius: 2px; background: rgba(0,0,0,0.28); color: #FFFFFF; resize: vertical; box-sizing: border-box"]],[]],"\n"]],"\n",["div",[["class","cta-row"],["style","display: flex; flex-wrap: wrap; gap: 12px"]],["\n",["a",[["class","btn form-btn"],["href","{{waHref}}"],["target","_blank"],["rel","noopener"],["style","display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 24px; border-radius: 2px; background: #0F7D40; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600; box-shadow: 0 10px 30px rgba(15,125,64,0.35)"]],[["svg",[["width","20"],["height","20"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"]],[["path",[["d","M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"]],[]]]],"Отправить в WhatsApp"]],"\n",["a",[["class","ghost form-btn"],["href","{{mailHref}}"],["style","display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.42); border-radius: 2px; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600"]],["Отправить на почту"]],"\n"]],"\n",["p",[["style","margin: 0; font-size: 13px; line-height: 1.55; color: rgba(255,255,255,0.62)"]],["Откроется WhatsApp или почта с готовым текстом заявки, останется нажать «Отправить»."]],"\n"]],"\n"]],"\n"]],"\n\n",["footer",[["style","background: {{t.foot}}"]],["\n",["div",[["aria-hidden","true"],["style","height: 1px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.38) 50%, rgba(255,255,255,0) 100%)"]],[]],"\n",["div",[["style","max-width: 1240px; margin: 0 auto; padding: 48px clamp(20px, 4vw, 48px) 36px; display: flex; flex-direction: column; gap: 36px; color: rgba(255,255,255,0.74)"]],["\n",["div",[["style","display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 64px"]],["\n",["div",[["style","flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px"]],["\n",["div",[["style","display: flex; align-items: center; gap: 12px"]],["\n",["img",[["src","assets/logo.svg"],["alt",""],["width","40"],["height","40"],["style","width: 40px; height: 40px; display: block"]],[]],"\n",["p",[["style","margin: 0; font-family: 'Unbounded', Verdana, sans-serif; font-weight: 600; font-size: 17px; color: #FFFFFF"]],["I.M.-Partner"]],"\n"]],"\n",["p",[["style","margin: 0; max-width: 28em; font-size: 15px; line-height: 1.6"]],["Комплекс работ по строительству сетей инженерно-технического обеспечения"]],"\n"]],"\n",["div",[["style","flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6"]],["\n",["p",[["style","margin: 0; color: #FFFFFF"]],["ТОО «I.M.-Partner»"]],"\n",["p",[["style","margin: 0"]],["БИН 090240019846"]],"\n",["p",[["style","margin: 0"]],["г. Тараз, ул. Ерденбека Ниеткалиева, 118А"]],"\n"]],"\n",["div",[["style","flex: 0 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.6"]],["\n",["a",[["class","navd"],["href","tel:+77781244486"],["onclick","{{onTel}}"],["style","color: rgba(255,255,255,0.74); text-decoration: none"]],["+7 778 124 44 86"]],"\n",["a",[["class","navd"],["href","mailto:i.m.partner@mail.ru"],["style","color: rgba(255,255,255,0.74); text-decoration: none"]],["i.m.partner@mail.ru"]],"\n"]],"\n"]],"\n",["p",[["style","margin: 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.10); font-size: 14px; color: rgba(255,255,255,0.6)"]],["© 2009–2026 ТОО «I.M.-Partner»"]],"\n"]],"\n"]],"\n\n",["sc-if",[["value","{{showToast}}"],["hint-placeholder-val","{{ false }}"]],["\n",["div",[["class","toast"],["role","status"],["style","display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100vw - 32px); padding: 8px 8px 8px 14px; box-sizing: border-box; background: {{t.glass}}; backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%); border: 1px solid rgba(255,255,255,0.22); border-radius: 6px; box-shadow: 0 16px 40px rgba(0,0,0,0.45); color: #FFFFFF; font-size: 15px"]],["\n",["svg",[["width","20"],["height","20"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2.2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"],["style","flex: 0 0 auto"]],[["path",[["d","M5 12.5l4.5 4.5L19 7.5"]],[]]]],"\n",["span",[["style","font-weight: 600"]],["{{toastText}}"]],"\n",["sc-if",[["value","{{toastCart}}"],["hint-placeholder-val","{{ true }}"]],[["a",[["href","#contacts"],["style","flex: 0 0 auto; display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 4px; background: rgba(255,255,255,0.12); color: #FFFFFF; text-decoration: none; font-weight: 600"]],["К заявке"]]]],"\n"]],"\n"]],"\n\n",["sc-if",[["value","{{certOpen}}"],["hint-placeholder-val","{{ false }}"]],["\n",["div",[["class","menu"],["role","dialog"],["aria-modal","true"],["aria-label","Просмотр сертификата"],["onclick","{{closeCertBg}}"],["style","position: fixed; inset: 0; z-index: 60; overflow-y: auto; background: rgba(5,8,12,0.9); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px)"]],["\n",["div",[["style","position: sticky; top: 0; z-index: 1; display: flex; justify-content: flex-end; gap: 10px; padding: 12px 16px; pointer-events: none"]],["\n",["button",[["class","icon-btn"],["type","button"],["aria-label","Закрыть просмотр"],["onclick","{{closeCert}}"],["style","pointer-events: auto; display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 1px solid rgba(255,255,255,0.3); border-radius: 4px; background: rgba(20,26,34,0.8); color: #FFFFFF; cursor: pointer"]],[["svg",[["width","22"],["height","22"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["aria-hidden","true"]],[["path",[["d","M6 6l12 12M18 6L6 18"]],[]]]]]],"\n"]],"\n",["div",[["style","max-width: 880px; margin: 0 auto; padding: 0 16px 40px; display: flex; flex-direction: column; gap: 16px"]],["\n",["sc-if",[["value","{{certIsProduct}}"],["hint-placeholder-val","{{ true }}"]],[["img",[["src","assets/cert-pe100.jpg"],["alt","Сертификат соответствия на трубы ПЭ100"],["width","1241"],["height","1754"],["style","display: block; width: 100%; height: auto; background: #FFFFFF; border-radius: 2px; box-shadow: 0 24px 60px rgba(0,0,0,0.6)"]],[]]]],"\n",["sc-if",[["value","{{certIsIso}}"],["hint-placeholder-val","{{ false }}"]],[["img",[["src","assets/cert-iso-1.jpg"],["alt","Сертификат ISO 9001, страница 1"],["width","1241"],["height","1754"],["style","display: block; width: 100%; height: auto; background: #FFFFFF; border-radius: 2px; box-shadow: 0 24px 60px rgba(0,0,0,0.6)"]],[]],["img",[["src","assets/cert-iso-2.jpg"],["alt","Сертификат ISO 9001, приложение"],["width","1241"],["height","1754"],["style","display: block; width: 100%; height: auto; margin-top: 16px; background: #FFFFFF; border-radius: 2px; box-shadow: 0 24px 60px rgba(0,0,0,0.6)"]],[]]]],"\n"]],"\n"]],"\n"]],"\n\n",["sc-if",[["value","{{showBar}}"],["hint-placeholder-val","{{ false }}"]],["\n",["div",[["class","mbar"],["style","position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 40; gap: 8px; padding: 8px; border-radius: 8px; background: {{t.glass}}; backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%); border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 16px 40px rgba(0,0,0,0.45)"]],["\n",["a",[["class","ghost"],["href","tel:+77781244486"],["onclick","{{onTel}}"],["style","flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border: 1px solid rgba(255,255,255,0.30); border-radius: 4px; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600"]],["\n",["svg",[["width","18"],["height","18"],["viewbox","0 0 24 24"],["fill","none"],["stroke","currentColor"],["stroke-width","2"],["stroke-linecap","round"],["stroke-linejoin","round"],["aria-hidden","true"]],[["path",[["d","M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"]],[]]]],"\nПозвонить"]],"\n",["a",[["class","btn"],["href","#contacts"],["style","flex: 1.3 1 0; display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 4px; background: {{accent}}; color: #FFFFFF; text-decoration: none; font-size: 15px; font-weight: 600"]],["Запросить КП",["sc-if",[["value","{{hasCart}}"],["hint-placeholder-val","{{ false }}"]],[["span",[["class","badge"]],["{{cartCount}}"]]]]]],"\n"]],"\n"]],"\n\n"]],"\n"]</script>
+<script type="application/json" id="dc-props">{"theme": "Стальной синий", "accent": "#D0202E"}</script>
+<script src="assets/three.min.js"></script>
+<script src="assets/dc-lite.js?v=1"></script>
+<script>
+class Component extends DCLogic {
+  componentDidMount() {
+    var self = this;
+    try {
+      var raw = window.localStorage.getItem('imp-cart');
+      if (raw) {
+        var arr = JSON.parse(raw);
+        if (Array.isArray(arr)) {
+          this.setState({ cart: arr.filter(function (x) { return x && typeof x.k === 'string'; }).map(function (x) { return { k: x.k, q: String(x.q == null ? '' : x.q) }; }) });
+        }
+      }
+    } catch (e) {}
+    try {
+      var rawF = window.localStorage.getItem('imp-form');
+      if (rawF) {
+        var fo = JSON.parse(rawF);
+        if (fo && typeof fo === 'object') {
+          var clean = {};
+          ['name', 'company', 'phone', 'email', 'msg'].forEach(function (k) { if (typeof fo[k] === 'string') clean[k] = fo[k].slice(0, 2000); });
+          this.setState({ form: clean });
+        }
+      }
+    } catch (e) {}
+    var glTries = 0;
+    var tryGL = function () { if (self.initGL()) return; if (++glTries < 40) self._glTimer = setTimeout(tryGL, 150); };
+    tryGL();
+    this.initLine();
+    var els = this._els || {};
+    var byId = function (k, id) { return els[k] || document.getElementById(id); };
+    if (typeof IntersectionObserver === 'undefined') return;
+    var reveal = { products: byId('products', 'products-list'), fiber: byId('fiber', 'fiber-steps'), map: byId('map', 'project-map') };
+    this._io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(reveal).forEach(function (k) {
+          if (reveal[k] === en.target) {
+            var o = {}; o['seen_' + k] = true; self.setState(o);
+            self._io.unobserve(en.target);
+          }
+        });
+      });
+    }, { threshold: 0.2 });
+    Object.keys(reveal).forEach(function (k) { if (reveal[k]) self._io.observe(reveal[k]); });
+    var hero = document.getElementById('hero');
+    var contacts = byId('contacts', 'contacts');
+    this._io2 = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.target === hero) {
+          self._heroHidden = !en.isIntersecting;
+          self.setState({ pastHero: !en.isIntersecting && en.boundingClientRect.top < 0 });
+        }
+        if (en.target === contacts) self.setState({ atContacts: en.isIntersecting });
+      });
+    }, { threshold: 0 });
+    if (hero) this._io2.observe(hero);
+    if (contacts) this._io2.observe(contacts);
+    this._onKey = function (e) {
+      if (e && e.key === 'Escape' && self.state && self.state.cert) {
+        try { document.body.style.overflow = ''; } catch (err) {}
+        self.setState({ cert: null });
+      }
+    };
+    window.addEventListener('keydown', this._onKey);
+    this.setState({ armed: true });
+  }
+  componentWillUnmount() {
+    if (this._onKey) window.removeEventListener('keydown', this._onKey);
+    if (this._io) this._io.disconnect();
+    if (this._io2) this._io2.disconnect();
+    if (this._tt) clearTimeout(this._tt);
+    if (this._glTimer) clearTimeout(this._glTimer);
+    if (this._zptKick) { window.removeEventListener('scroll', this._zFollow, { capture: true }); window.removeEventListener('resize', this._zptKick); }
+    if (this._zRO) this._zRO.disconnect();
+    if (this._zTimer) clearInterval(this._zTimer);
+    if (this._zRaf) cancelAnimationFrame(this._zRaf);
+    if (this._raf) cancelAnimationFrame(this._raf);
+    if (this._gl) {
+      var g = this._gl;
+      try {
+        g.canvas.removeEventListener('pointerdown', g.onDown);
+        g.canvas.removeEventListener('pointermove', g.onMove);
+        g.canvas.removeEventListener('pointerup', g.onUp);
+        g.canvas.removeEventListener('pointercancel', g.onUp);
+        g.envRT.dispose(); g.pmrem.dispose(); g.renderer.dispose();
+      } catch (e) {}
+    }
+    try { document.body.style.overflow = ''; } catch (e) {}
+  }
+  saveCart(cart) {
+    try { window.localStorage.setItem('imp-cart', JSON.stringify(cart)); } catch (e) {}
+  }
+  initLine() {
+    var self = this;
+    var ids = ['products-title', 'calc-title', 'fiber-title', 'projects-title', 'about-title', 'certs-title', 'contacts-title'];
+    var cssDriven = !!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'));
+    var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var cur = -1, last = 0;
+    var measure = function () {
+      var root = self._els && self._els.root, line = self._els && self._els.zpt;
+      if (!root || !line) return null;
+      var rr = root.getBoundingClientRect();
+      var ys = [];
+      for (var i = 0; i < ids.length; i++) {
+        var h = root.querySelector('#' + ids[i]);
+        if (!h) return null;
+        var r = h.getBoundingClientRect();
+        ys.push(r.top - rr.top + Math.min(r.height, 60) / 2);
+      }
+      var top = ys[0], H = ys[ys.length - 1] - top;
+      if (H <= 0) return null;
+      var m = self._zM;
+      if (!m || m.line !== line || Math.abs(m.top - top) > 0.5 || Math.abs(m.H - H) > 0.5) {
+        line.style.setProperty('--zt', top.toFixed(1) + 'px');
+        line.style.setProperty('--zh', H.toFixed(1) + 'px');
+        var nodes = line.getElementsByClassName('zn');
+        for (var k = 0; k < nodes.length && k < ys.length; k++) nodes[k].style.setProperty('--y', (ys[k] - top).toFixed(1) + 'px');
+        if (!line.hasAttribute('data-ready')) line.setAttribute('data-ready', '');
+      }
+      self._zM = { line: line, root: root, top: top, H: H, ys: ys.map(function (y) { return y - top; }) };
+      return self._zM;
+    };
+    var step = function (ts) {
+      self._zRaf = 0;
+      var m = self._zM;
+      if (!m || cssDriven) return;
+      var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      var target = (vh * 0.62 - (m.root.getBoundingClientRect().top + m.top)) / m.H;
+      target = Math.max(0, Math.min(1, target));
+      if (cur < 0 || reduce) cur = target;
+      var dt = last ? Math.min(64, Math.max(1, ts - last)) : 16.7;
+      last = ts;
+      cur += (target - cur) * (1 - Math.pow(0.8, dt / 16.7));
+      if (Math.abs(target - cur) < 0.0003) cur = target;
+      m.line.style.setProperty('--zp', cur.toFixed(5));
+      var nodes = m.line.getElementsByClassName('zn'), reach = cur * m.H;
+      for (var k = 0; k < nodes.length && k < m.ys.length; k++) {
+        var on = reach >= m.ys[k] - 1;
+        if (on !== nodes[k].hasAttribute('data-on')) { if (on) nodes[k].setAttribute('data-on', ''); else nodes[k].removeAttribute('data-on'); }
+      }
+      if (cur !== target) self._zRaf = requestAnimationFrame(step); else last = 0;
+    };
+    var follow = function () { if (!self._zRaf && !cssDriven) self._zRaf = requestAnimationFrame(step); };
+    var remeasure = function () { measure(); follow(); };
+    this._zptKick = remeasure;
+    this._zFollow = follow;
+    if (!cssDriven) window.addEventListener('scroll', follow, { passive: true, capture: true });
+    window.addEventListener('resize', remeasure, { passive: true });
+    if (typeof ResizeObserver !== 'undefined' && this._els && this._els.root) {
+      this._zRO = new ResizeObserver(remeasure);
+      this._zRO.observe(this._els.root);
+    }
+    this._zTimer = setInterval(remeasure, 1500);
+    remeasure();
+  }
+  initGL() {
+    var self = this;
+    if (this._gl || this._glFailed) return true;
+    var THREE = window.THREE;
+    var canvas = this._els && this._els.gl;
+    if (!THREE || !canvas || !this._D) return false;
+    var renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (e) { this._glFailed = true; return true; }
+    var pr = Math.min(window.devicePixelRatio || 1, 2);
+    renderer.setPixelRatio(pr);
+    renderer.outputEncoding = THREE.sRGBEncoding;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.18;
+    renderer.setClearColor(0x000000, 0);
+
+    var scene = new THREE.Scene();
+    var camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+    camera.position.set(0, 0, 8);
+
+    // studio light box reflected in the chrome
+    var pmrem = new THREE.PMREMGenerator(renderer);
+    var env = new THREE.Scene();
+    env.background = new THREE.Color(0x26303d);
+    var panel = function (w, h, pos, rot, color) {
+      var mesh = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: color, side: THREE.DoubleSide }));
+      mesh.position.set(pos[0], pos[1], pos[2]);
+      mesh.rotation.set(rot[0], rot[1], rot[2]);
+      env.add(mesh);
+    };
+    panel(14, 2, [0, 6, 0], [Math.PI / 2, 0, 0], 0xffffff);
+    panel(2.4, 10, [-7, 0, 1], [0, Math.PI / 2, 0], 0xe6eef9);
+    panel(2.4, 10, [7, 0, -1], [0, -Math.PI / 2, 0], 0xffffff);
+    panel(14, 4, [0, -6, 2], [-Math.PI / 2, 0, 0], 0x4a586e);
+    panel(12, 0.7, [0, 2.3, 7.5], [0, Math.PI, 0], 0xffffff);
+    panel(12, 2, [0, -1.7, 7.5], [0, Math.PI, 0], 0x6b7a90);
+    panel(2, 2, [3.6, 0.6, 7], [0, Math.PI, 0], 0xd0202e);
+    var envRT = pmrem.fromScene(env, 0.04);
+    scene.environment = envRT.texture;
+
+    var chrome = new THREE.MeshPhysicalMaterial({ color: 0xf4f6f8, metalness: 1, roughness: 0.12, clearcoat: 0.7, clearcoatRoughness: 0.06, envMapIntensity: 1.1 });
+    var face = new THREE.MeshPhysicalMaterial({ color: 0xe8ecf0, metalness: 1, roughness: 0.28, side: THREE.DoubleSide, envMapIntensity: 1.2 });
+    var innerMat = new THREE.MeshStandardMaterial({ color: 0x2a313b, metalness: 0.7, roughness: 0.45, side: THREE.BackSide });
+    var L = 3.4;
+    var outer = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, L, 128, 1, true), chrome);
+    var bore = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, L, 128, 1, true), innerMat);
+    var ends = new THREE.Group();
+    var pipe = new THREE.Group();
+    pipe.add(outer); pipe.add(bore); pipe.add(ends);
+    pipe.rotation.z = Math.PI / 2;
+    var pivot = new THREE.Group();
+    pivot.add(pipe);
+    pivot.rotation.set(0.38, -0.75, 0);
+    scene.add(pivot);
+
+    var setSize = function (R, r) {
+      outer.scale.set(R, 1, R);
+      bore.scale.set(r, 1, r);
+      while (ends.children.length) { var ch = ends.children[0]; ends.remove(ch); ch.geometry.dispose(); }
+      [L / 2, -L / 2].forEach(function (y, k) {
+        var ring = new THREE.Mesh(new THREE.RingGeometry(r, R, 128), face);
+        ring.rotation.x = k === 0 ? -Math.PI / 2 : Math.PI / 2;
+        ring.position.y = y;
+        ends.add(ring);
+      });
+    };
+    var target = function () {
+      var s = self.state || {};
+      var i = (typeof s.idx === 'number') ? s.idx : 6;
+      var d = self._D[i], e = self._W[i];
+      var R = 0.32 + 0.98 * Math.sqrt(d / 630);
+      return { R: R, r: R * (1 - 2 * e / d) };
+    };
+    var cur = { R: 0.15, r: 0.12 };
+    setSize(cur.R, cur.r);
+
+    var drag = { on: false, x: 0, y: 0, vx: 0, vy: 0 };
+    var BASE_Y = -0.75, BASE_X = 0.38;
+    var view = { y: BASE_Y, idle: 0 };
+    var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+    var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var clampX = function (v) { return Math.max(-1.1, Math.min(1.1, v)); };
+    var onDown = function (ev) {
+      drag.on = true; drag.x = ev.clientX; drag.y = ev.clientY; drag.vx = 0; drag.vy = 0; view.idle = 0;
+      canvas.style.cursor = 'grabbing';
+      try { canvas.setPointerCapture(ev.pointerId); } catch (e) {}
+      if (!(self.state && self.state.glTouched)) self.setState({ glTouched: true });
+    };
+    var onMove = function (ev) {
+      if (!drag.on) return;
+      var dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+      drag.x = ev.clientX; drag.y = ev.clientY;
+      drag.vy = dx * 0.008; drag.vx = dy * 0.008;
+      view.y += drag.vy;
+      view.idle = 0;
+      pivot.rotation.x = clampX(pivot.rotation.x + drag.vx);
+    };
+    var onUp = function (ev) {
+      drag.on = false;
+      canvas.style.cursor = 'grab';
+      try { canvas.releasePointerCapture(ev.pointerId); } catch (e) {}
+    };
+    canvas.addEventListener('pointerdown', onDown);
+    canvas.addEventListener('pointermove', onMove);
+    canvas.addEventListener('pointerup', onUp);
+    canvas.addEventListener('pointercancel', onUp);
+
+    var loop = function () {
+      self._raf = requestAnimationFrame(loop);
+      if (self._heroHidden || document.hidden) return;
+      var w = canvas.clientWidth, h = canvas.clientHeight;
+      if (!w || !h) return;
+      if (canvas.width !== Math.round(w * pr) || canvas.height !== Math.round(h * pr)) {
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      }
+      var tg = target();
+      if (Math.abs(tg.R - cur.R) > 0.0005 || Math.abs(tg.r - cur.r) > 0.0005) {
+        cur.R += (tg.R - cur.R) * 0.14;
+        cur.r += (tg.r - cur.r) * 0.14;
+        if (Math.abs(tg.R - cur.R) <= 0.0005) { cur.R = tg.R; cur.r = tg.r; }
+        setSize(cur.R, cur.r);
+      }
+      if (!drag.on) {
+        drag.vy *= 0.94; drag.vx *= 0.9;
+        view.y += drag.vy;
+        pivot.rotation.x = clampX(pivot.rotation.x + drag.vx);
+        if (++view.idle > 150) {
+          var home = BASE_Y + Math.round((view.y - BASE_Y) / Math.PI) * Math.PI;
+          view.y += (home - view.y) * 0.03;
+          pivot.rotation.x += (BASE_X - pivot.rotation.x) * 0.03;
+        }
+      }
+      var now = (window.performance && performance.now) ? performance.now() : Date.now();
+      var sway = reduce ? 0 : Math.sin((now - t0) / 1000 * 0.55) * 0.34;
+      pivot.rotation.y = view.y + sway;
+      renderer.render(scene, camera);
+    };
+    this._gl = { renderer: renderer, pmrem: pmrem, envRT: envRT, canvas: canvas, onDown: onDown, onMove: onMove, onUp: onUp };
+    this._raf = requestAnimationFrame(loop);
+    this.setState({ gl3d: true });
+    return true;
+  }
+  renderVals() {
+    var LANG = 'ru';
+    var self = this;
+    if (!this._refs) {
+      this._els = {};
+      this._refs = {
+        products: function (el) { if (el) self._els.products = el; },
+        fiber: function (el) { if (el) self._els.fiber = el; },
+        map: function (el) { if (el) self._els.map = el; },
+        contacts: function (el) { if (el) self._els.contacts = el; },
+        gl: function (el) { if (el) self._els.gl = el; },
+        root: function (el) { if (el) self._els.root = el; },
+        zpt: function (el) { if (el && el !== self._els.zpt) { self._els.zpt = el; if (self._zptKick) self._zptKick(); } }
+      };
+    }
+    var st = this.state || {};
+    var DEC = LANG === 'en' ? '.' : ',';
+    var GRP = LANG === 'en' ? ',' : ' ';
+    var f1 = function (n) { return n.toFixed(1).replace('.', DEC); };
+    var fx = function (n, k) { return n.toFixed(k).replace('.', DEC); };
+    var fint = function (n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, GRP); };
+    var plural = function (n, one, few, many) { var a = n % 10, b = n % 100; if (a === 1 && b !== 11) return one; if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return few; return many; };
+    var en1 = function (n, one, other) { return n === 1 ? one : other; };
+    var TX = {
+      ru: { mm: 'мм', kg: 'кг', t: 'т', bar: 'бар', m: 'м', pcs: 'шт',
+        coils: function (n, L) { return fint(n) + ' ' + plural(n, 'бухта', 'бухты', 'бухт') + ' по ' + L + ' м'; },
+        lengths: function (n) { return fint(n) + ' ' + plural(n, 'отрезок', 'отрезка', 'отрезков') + ' по 12 м'; },
+        trucks: function (n) { return '≈ ' + fint(n) + ' ' + plural(n, 'фура', 'фуры', 'фур'); },
+        pipe: function (d, e, s) { return 'Труба ПЭ100 Ø' + d + '×' + e + ' мм, SDR ' + s; },
+        added: 'Добавлено в заявку', already: 'Уже в заявке', phoneCopied: 'Номер скопирован: +7 778 124 44 86',
+        greet: 'Здравствуйте! Заявка с сайта I.M.-Partner.', items: 'Позиции:', noQty: 'количество уточню',
+        lComment: 'Комментарий', lName: 'ФИО', lCompany: 'Компания', lPhone: 'Телефон', lEmail: 'Почта', subject: 'Заявка с сайта I.M.-Partner',
+        prod: { water: 'Трубы ПЭ100 для водоснабжения', gas: 'Трубы ПЭ для газопроводов', duct: 'Защитная труба ЗПТ для ВОЛС', ppr: 'Трубы ПП-R', pvc: 'Трубы ПВХ', corr: 'Гофрированные трубы', fit: 'Фитинги для ПЭ-труб' } },
+      en: { mm: 'mm', kg: 'kg', t: 't', bar: 'bar', m: 'm', pcs: 'pcs',
+        coils: function (n, L) { return fint(n) + ' ' + en1(n, 'coil', 'coils') + ' of ' + L + ' m'; },
+        lengths: function (n) { return fint(n) + ' ' + en1(n, 'length', 'lengths') + ' of 12 m'; },
+        trucks: function (n) { return '≈ ' + fint(n) + ' ' + en1(n, 'truck', 'trucks'); },
+        pipe: function (d, e, s) { return 'PE100 pipe Ø' + d + '×' + e + ' mm, SDR ' + s; },
+        added: 'Added to your request', already: 'Already in your request', phoneCopied: 'Number copied: +7 778 124 44 86',
+        greet: 'Hello! This is a request from the I.M.-Partner website.', items: 'Items:', noQty: 'quantity to be confirmed',
+        lComment: 'Comment', lName: 'Full name', lCompany: 'Company', lPhone: 'Phone', lEmail: 'Email', subject: 'Request from the I.M.-Partner website',
+        prod: { water: 'PE100 water supply pipes', gas: 'PE gas pipes', duct: 'Protective HDPE duct for fibre optic cable', ppr: 'PP-R pipes', pvc: 'PVC pipes', corr: 'Corrugated pipes', fit: 'Fittings for PE pipes' } },
+      kz: { mm: 'мм', kg: 'кг', t: 'т', bar: 'бар', m: 'м', pcs: 'дана',
+        coils: function (n, L) { return L + ' м-ден ' + fint(n) + ' орам'; },
+        lengths: function (n) { return '12 м-ден ' + fint(n) + ' кесінді'; },
+        trucks: function (n) { return '≈ ' + fint(n) + ' фура'; },
+        pipe: function (d, e, s) { return 'ПЭ100 құбыры Ø' + d + '×' + e + ' мм, SDR ' + s; },
+        added: 'Өтінімге қосылды', already: 'Өтінімде бар', phoneCopied: 'Нөмір көшірілді: +7 778 124 44 86',
+        greet: 'Сәлеметсіз бе! Бұл — I.M.-Partner сайтынан өтінім.', items: 'Позициялар:', noQty: 'саны кейін нақтыланады',
+        lComment: 'Түсініктеме', lName: 'Аты-жөні', lCompany: 'Компания', lPhone: 'Телефон', lEmail: 'Электрондық пошта', subject: 'I.M.-Partner сайтынан өтінім',
+        prod: { water: 'Сумен жабдықтауға арналған ПЭ100 құбырлары', gas: 'Газ құбыржолдарына арналған ПЭ құбырлары', duct: 'Оптикалық кабельге арналған ЗПТ қорғаныш құбыры', ppr: 'ПП-R құбырлары', pvc: 'ПВХ құбырлары', corr: 'Гофрленген құбырлар', fit: 'ПЭ құбырларына арналған фитингтер' } }
+    };
+    var X = TX[LANG];
+
+    var D = [20, 25, 32, 40, 50, 63, 75, 90, 110, 125, 140, 160, 180, 200, 225, 250, 280, 315, 355, 400, 450, 500, 560, 630];
+    var W = [2.0, 2.3, 3.0, 3.7, 4.6, 5.8, 6.8, 8.2, 10.0, 11.4, 12.7, 14.6, 16.4, 18.2, 20.5, 22.7, 25.4, 28.6, 32.2, 36.3, 40.9, 45.4, 50.8, 57.2];
+    var W17 = [0, 0, 0, 2.4, 3.0, 3.8, 4.5, 5.4, 6.6, 7.4, 8.3, 9.5, 10.7, 11.9, 13.4, 14.8, 16.6, 18.7, 21.1, 23.7, 26.7, 29.7, 33.2, 37.4];
+    this._D = D; this._W = W;
+
+    // hero cross-section
+    var idx = (typeof st.idx === 'number') ? st.idx : 6;
+    var d = D[idx], e = W[idx], bore = d - 2 * e;
+    var rings = D.map(function (x, i) {
+      var c = 'transparent';
+      if (x > d) c = 'rgba(255,255,255,0.16)';
+      else if (x < bore) c = 'rgba(255,255,255,0.12)';
+      return { w: (x / 630 * 100).toFixed(3), c: c, delay: i * 40 };
+    });
+
+    // theme
+    var THEMES = {
+      'Стальной синий': { deep: '#1F2C3E', alt: '#26354A', glow: '#46607F', card: '#2F405A', foot: '#172130' },
+      'Мокрый асфальт': { deep: '#2C3138', alt: '#353B43', glow: '#5A636E', card: '#414852', foot: '#23272C' },
+      'Бордо': { deep: '#2E1016', alt: '#3A151C', glow: '#66293A', card: '#47202A', foot: '#240C11' },
+      'Тёмная бирюза': { deep: '#0F2D33', alt: '#153A41', glow: '#2F6169', card: '#1E4950', foot: '#0B2327' },
+      'Графит': { deep: '#090A0C', alt: '#0F1114', glow: '#2E353D', card: '#1B1F24', foot: '#060708' }
+    };
+    var base = THEMES[this.props.theme] || THEMES['Стальной синий'];
+    var hx = parseInt(base.deep.slice(1), 16);
+    var t = { deep: base.deep, alt: base.alt, glow: base.glow, card: base.card, foot: base.foot,
+      glass: 'rgba(' + ((hx >> 16) & 255) + ',' + ((hx >> 8) & 255) + ',' + (hx & 255) + ',0.78)' };
+
+    // calculator
+    var cIdx = (typeof st.cIdx === 'number') ? st.cIdx : 8;
+    var cSdr = (st.cSdr === 17 && W17[cIdx]) ? 17 : 11;
+    var cLenStr = (typeof st.cLen === 'string') ? st.cLen : '1000';
+    var cLen = Math.max(0, Math.floor(Number(cLenStr) || 0));
+    var cd = D[cIdx], ce = cSdr === 17 ? W17[cIdx] : W[cIdx];
+    var kgm = Math.PI * (cd - ce) * ce * 0.95 / 1000;
+    var totalKg = kgm * cLen;
+    var coil = cd <= 110;
+    var coilLen = cd <= 50 ? 200 : 100;
+    var perTruckM = coil ? 72 / (Math.pow(cd / 1000, 2) * 4) : Math.max(1, Math.floor(2450 / cd) * Math.floor(2700 / cd)) * 12;
+    var trucks = cLen ? Math.max(1, Math.ceil(totalKg / 20000), Math.ceil(cLen / perTruckM)) : 0;
+    var c = {
+      wall: f1(ce) + ' ' + X.mm,
+      pressure: (cSdr === 11 ? '16' : '10') + ' ' + X.bar,
+      kgm: '≈ ' + fx(kgm, kgm < 1 ? 2 : 1) + ' ' + X.kg,
+      total: cLen ? (totalKg >= 1000 ? '≈ ' + f1(totalKg / 1000) + ' ' + X.t : '≈ ' + fint(totalKg) + ' ' + X.kg) : '—',
+      supply: cLen ? (coil ? X.coils(Math.ceil(cLen / coilLen), coilLen) : X.lengths(Math.ceil(cLen / 12))) : '—',
+      trucks: cLen ? X.trucks(trucks) : '—',
+      noAdd: !cLen
+    };
+    var segStyle = function (on) { return { bg: on ? 'rgba(255,255,255,0.16)' : 'transparent', bd: on ? 'rgba(255,255,255,0.6)' : 'rgba(255,255,255,0.22)', pressed: on ? 'true' : 'false' }; };
+    var s11 = segStyle(cSdr === 11);
+    var s17 = segStyle(cSdr === 17); s17.disabled = !W17[cIdx];
+    var lenChips = [100, 500, 1000, 5000].map(function (n) {
+      var s = segStyle(cLen === n);
+      return { label: fint(n) + ' ' + X.m, bg: s.bg, bd: s.bd, pressed: s.pressed, on: function () { self.setState({ cLen: String(n) }); } };
+    });
+    var diaOpts = D.map(function (x, i) { return { v: String(i), label: 'Ø ' + x + ' ' + X.mm }; });
+
+    // request cart
+    var cart = Array.isArray(st.cart) ? st.cart : [];
+    var current = function () { return (self.state && Array.isArray(self.state.cart)) ? self.state.cart : []; };
+    var commit = function (next, toast) {
+      self.saveCart(next);
+      var o = { cart: next };
+      if (toast) o.toast = toast;
+      self.setState(o);
+      if (toast) {
+        if (self._tt) clearTimeout(self._tt);
+        self._tt = setTimeout(function () { self.setState({ toast: null }); }, 2600);
+      }
+    };
+    var addKey = function (k, q) {
+      var cur = current();
+      var i = -1;
+      cur.forEach(function (it, j) { if (it.k === k) i = j; });
+      if (i >= 0) {
+        if (!q) { commit(cur, 'already'); return; }
+        var next = cur.map(function (it, j) { return j === i ? { k: it.k, q: String((Number(it.q) || 0) + q) } : it; });
+        commit(next, 'added');
+        return;
+      }
+      commit(cur.concat([{ k: k, q: q ? String(q) : '' }]), 'added');
+    };
+    var itemName = function (k) {
+      if (k.indexOf('p:') === 0) return X.prod[k.slice(2)] || k;
+      var p = k.split(':');
+      var dd = Number(p[1]), ss = Number(p[2]);
+      var ii = D.indexOf(dd);
+      if (ii < 0) return k;
+      var ee = ss === 17 ? W17[ii] : W[ii];
+      return X.pipe(dd, f1(ee), ss);
+    };
+    var cartView = cart.map(function (it, i) {
+      return {
+        name: itemName(it.k),
+        unit: it.k === 'p:fit' ? X.pcs : X.m,
+        q: it.q,
+        onQty: function (ev) {
+          var v = String(ev.target.value || '').replace(/[^\d]/g, '').slice(0, 7);
+          commit(current().map(function (x, j) { return j === i ? { k: x.k, q: v } : x; }));
+        },
+        onRemove: function () { commit(current().filter(function (x, j) { return j !== i; })); }
+      };
+    });
+    var KEYS = ['water', 'gas', 'duct', 'ppr', 'pvc', 'corr', 'fit'];
+    var inCart = {}, notCart = {}, add = {};
+    KEYS.forEach(function (k) {
+      var has = cart.some(function (it) { return it.k === 'p:' + k; });
+      inCart[k] = has; notCart[k] = !has;
+      add[k] = function () { addKey('p:' + k, 0); };
+    });
+
+    // contact form + ready-made WhatsApp / e-mail message
+    var form = st.form || {};
+    var formView = { name: form.name || '', company: form.company || '', phone: form.phone || '', email: form.email || '', msg: form.msg || '' };
+    var onForm = {};
+    ['name', 'company', 'phone', 'email', 'msg'].forEach(function (k) {
+      onForm[k] = function (ev) {
+        var f = Object.assign({}, (self.state && self.state.form) || {});
+        f[k] = String(ev.target.value || '').slice(0, 2000);
+        self.setState({ form: f });
+        try { window.localStorage.setItem('imp-form', JSON.stringify(f)); } catch (e) {}
+      };
+    });
+    var lines = [X.greet];
+    if (cart.length) {
+      lines.push('');
+      lines.push(X.items);
+      cart.forEach(function (it, i) {
+        var q = Number(it.q);
+        lines.push((i + 1) + '. ' + itemName(it.k) + ' — ' + (q ? fint(q) + ' ' + (it.k === 'p:fit' ? X.pcs : X.m) : X.noQty));
+      });
+    }
+    var extra = [];
+    if (formView.msg.trim()) extra.push(X.lComment + ': ' + formView.msg.trim());
+    if (formView.name.trim()) extra.push(X.lName + ': ' + formView.name.trim());
+    if (formView.company.trim()) extra.push(X.lCompany + ': ' + formView.company.trim());
+    if (formView.phone.trim()) extra.push(X.lPhone + ': ' + formView.phone.trim());
+    if (formView.email.trim()) extra.push(X.lEmail + ': ' + formView.email.trim());
+    if (extra.length) { lines.push(''); lines = lines.concat(extra); }
+    var body = lines.join('\n');
+    var waHref = 'https://wa.me/77781244486?text=' + encodeURIComponent(body);
+    var mailHref = 'mailto:i.m.partner@mail.ru?subject=' + encodeURIComponent(X.subject) + '&body=' + encodeURIComponent(body);
+
+    var setMenu = function (open) {
+      try { document.body.style.overflow = open ? 'hidden' : ''; } catch (err) {}
+      self.setState({ menuOpen: open });
+    };
+    var setCert = function (k) {
+      try { document.body.style.overflow = k ? 'hidden' : ''; } catch (err) {}
+      self.setState({ cert: k });
+    };
+    var armed = !!st.armed;
+    var cls = function (k) { return armed ? (st['seen_' + k] ? 'go' : 'pre') : ''; };
+
+    return {
+      t: t,
+      accent: this.props.accent ?? '#D0202E',
+      refs: this._refs,
+      rings: rings, idx: idx,
+      pipeW: (d / 630 * 100).toFixed(3), boreW: (bore / 630 * 100).toFixed(3),
+      dLabel: String(d), dText: d + ' ' + X.mm, eLabel: f1(e), boreLabel: f1(bore),
+      onDia: function (ev) { self.setState({ idx: Number(ev.target.value) }); },
+      clsProducts: cls('products'), clsFiber: cls('fiber'), clsMap: cls('map'),
+      menuOpen: !!st.menuOpen, menuOpenStr: st.menuOpen ? 'true' : 'false',
+      openMenu: function () { setMenu(true); },
+      closeMenu: function () { setMenu(false); },
+      showBar: !!st.pastHero && !st.menuOpen && !st.atContacts && !st.cert,
+      certOpen: !!st.cert, certIsProduct: st.cert === 'product', certIsIso: st.cert === 'iso',
+      openCert: { product: function () { setCert('product'); }, iso: function () { setCert('iso'); } },
+      closeCert: function () { setCert(null); },
+      closeCertBg: function (ev) { if (ev && ev.target === ev.currentTarget) setCert(null); },
+
+      c: c, s11: s11, s17: s17, lenChips: lenChips, diaOpts: diaOpts,
+      cIdxStr: String(cIdx), cLenStr: cLenStr,
+      onCDia: function (ev) {
+        var i = Number(ev.target.value);
+        var o = { cIdx: i };
+        if (!W17[i]) o.cSdr = 11;
+        self.setState(o);
+      },
+      setSdr11: function () { self.setState({ cSdr: 11 }); },
+      setSdr17: function () { if (W17[cIdx]) self.setState({ cSdr: 17 }); },
+      onCLen: function (ev) { self.setState({ cLen: String(ev.target.value || '').replace(/[^\d]/g, '').slice(0, 7) }); },
+      addCalc: function () { if (cLen) addKey('c:' + cd + ':' + cSdr, cLen); },
+
+      cartView: cartView, cartCount: String(cart.length),
+      hasCart: cart.length > 0, emptyCart: cart.length === 0,
+      inCart: inCart, notCart: notCart, add: add,
+      showToast: !!st.toast,
+      toastText: st.toast === 'phone' ? X.phoneCopied : (st.toast === 'already' ? X.already : X.added),
+      toastCart: st.toast !== 'phone',
+      onTel: function (ev) {
+        var framed = false;
+        try { framed = window.self !== window.top; } catch (e) { framed = true; }
+        if (!framed) return;
+        if (ev && ev.preventDefault) ev.preventDefault();
+        try { window.open('tel:+77781244486', '_blank'); } catch (e) {}
+        try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('+7 778 124 44 86').catch(function () {}); } catch (e) {}
+        self.setState({ toast: 'phone' });
+        if (self._tt) clearTimeout(self._tt);
+        self._tt = setTimeout(function () { self.setState({ toast: null }); }, 3200);
+      },
+
+      form: formView, onForm: onForm, waHref: waHref, mailHref: mailHref,
+      show2d: !st.gl3d, glOpacity: st.gl3d ? '1' : '0', glHint: !!st.gl3d && !st.glTouched
+    };
+  }
+}
+window.Component = Component;
+</script>
+</body>
+</html>
