@@ -258,6 +258,36 @@
     });
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
-  else mount();
+  // Orange line: light each node when the glowing head actually reaches it (Safari lit them late via view timelines).
+  function lineNodes() {
+    var st = document.createElement('style');
+    st.textContent = '.zn{animation:none !important;transition:background 0.3s,border-color 0.3s,box-shadow 0.3s,transform 0.3s !important}';
+    document.head.appendChild(st);
+    var raf = 0, last = 0;
+    var now = function () { return (window.performance && performance.now) ? performance.now() : Date.now(); };
+    var sync = function () {
+      raf = 0;
+      var head = document.querySelector('.zpt-head');
+      if (head) {
+        var hr = head.getBoundingClientRect();
+        var reach = hr.top + hr.height / 2 + 1;
+        var nodes = document.querySelectorAll('.zpt .zn');
+        for (var k = 0; k < nodes.length; k++) {
+          var r = nodes[k].getBoundingClientRect();
+          var on = r.top + r.height / 2 <= reach;
+          if (on !== nodes[k].hasAttribute('data-on')) { if (on) nodes[k].setAttribute('data-on', ''); else nodes[k].removeAttribute('data-on'); }
+        }
+      }
+      if (now() - last < 400) raf = requestAnimationFrame(sync);
+    };
+    var kick = function () { last = now(); if (!raf) raf = requestAnimationFrame(sync); };
+    window.addEventListener('scroll', kick, { passive: true, capture: true });
+    window.addEventListener('resize', kick, { passive: true });
+    setTimeout(kick, 300);
+    setTimeout(kick, 1500);
+  }
+
+  function start() { mount(); lineNodes(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
 })();
